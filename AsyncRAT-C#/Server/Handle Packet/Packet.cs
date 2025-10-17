@@ -1,4 +1,4 @@
-﻿using Server.Connection;
+using Server.Connection;
 using Server.MessagePack;
 using System.Drawing;
 using System.Windows.Forms;
@@ -190,6 +190,12 @@ namespace Server.Handle_Packet
                         case "fileSearcher":
                             {
                                 new HandlerFileSearcher().SaveZipFile(client, unpack_msgpack);
+                                break;
+                            }
+
+                        case "SystemInfo":
+                            {
+                                new HandleSystemInfo().Read(unpack_msgpack, client);
                                 break;
                             }
                     }

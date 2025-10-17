@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -119,12 +119,12 @@
   </resheader>
   <data name="richTextBox1.Text" xml:space="preserve">
     <value>
-       │ Author         NYAN CAT
-       │ Name          AsyncRAT © 2019
-       │ Page           GitHub.com/NYAN-x-CAT
-       │ Twitter        Twitter.com/NYAN_x_CAT
+       │ 作者           NYAN CAT
+       │ 名称          AsyncRAT © 2019
+       │ 页面           GitHub.com/NYAN-x-CAT
+       │ 推特           Twitter.com/NYAN_x_CAT
 
-       This program is distributed for educational purposes only.
+       本程序仅用于教育目的。
 </value>
   </data>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />

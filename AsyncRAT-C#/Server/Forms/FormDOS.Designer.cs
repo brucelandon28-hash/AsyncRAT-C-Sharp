@@ -1,4 +1,4 @@
-﻿namespace Server.Forms
+namespace Server.Forms
 {
     partial class FormDOS
     {
@@ -60,7 +60,7 @@
             this.groupBox1.Size = new System.Drawing.Size(596, 114);
             this.groupBox1.TabIndex = 0;
             this.groupBox1.TabStop = false;
-            this.groupBox1.Text = "Target";
+            this.groupBox1.Text = "目标";
             // 
             // label2
             // 
@@ -69,7 +69,7 @@
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(52, 20);
             this.label2.TabIndex = 2;
-            this.label2.Text = "PORT";
+            this.label2.Text = "端口";
             // 
             // label1
             // 
@@ -78,7 +78,7 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(53, 20);
             this.label1.TabIndex = 2;
-            this.label1.Text = "HOST";
+            this.label1.Text = "主机";
             // 
             // txtPort
             // 
@@ -106,7 +106,7 @@
             this.groupBox2.Size = new System.Drawing.Size(596, 102);
             this.groupBox2.TabIndex = 1;
             this.groupBox2.TabStop = false;
-            this.groupBox2.Text = "Settings";
+            this.groupBox2.Text = "设置";
             // 
             // label4
             // 
@@ -115,7 +115,7 @@
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(38, 20);
             this.label4.TabIndex = 5;
-            this.label4.Text = "min.";
+            this.label4.Text = "分钟";
             // 
             // label3
             // 
@@ -124,7 +124,7 @@
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(80, 20);
             this.label3.TabIndex = 4;
-            this.label3.Text = "TIMEOUT";
+            this.label3.Text = "超时";
             // 
             // txtTimeout
             // 
@@ -143,7 +143,7 @@
             this.groupBox3.Size = new System.Drawing.Size(596, 100);
             this.groupBox3.TabIndex = 2;
             this.groupBox3.TabStop = false;
-            this.groupBox3.Text = "Command";
+            this.groupBox3.Text = "命令";
             // 
             // btnStop
             // 
@@ -152,7 +152,7 @@
             this.btnStop.Name = "btnStop";
             this.btnStop.Size = new System.Drawing.Size(107, 43);
             this.btnStop.TabIndex = 1;
-            this.btnStop.Text = "Stop";
+            this.btnStop.Text = "停止";
             this.btnStop.UseVisualStyleBackColor = true;
             this.btnStop.Click += new System.EventHandler(this.BtnStop_Click);
             // 
@@ -162,7 +162,7 @@
             this.btnAttack.Name = "btnAttack";
             this.btnAttack.Size = new System.Drawing.Size(107, 43);
             this.btnAttack.TabIndex = 0;
-            this.btnAttack.Text = "Attack";
+            this.btnAttack.Text = "攻击";
             this.btnAttack.UseVisualStyleBackColor = true;
             this.btnAttack.Click += new System.EventHandler(this.BtnAttack_Click);
             // 
@@ -187,7 +187,7 @@
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FormDOS";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "DOS";
+            this.Text = "DOS攻击";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.FormDOS_FormClosing);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();

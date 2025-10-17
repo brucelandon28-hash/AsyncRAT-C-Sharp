@@ -1,4 +1,4 @@
-﻿namespace Plugin
+namespace Plugin
 {
     partial class FormChat
     {
@@ -76,7 +76,7 @@
             this.ShowIcon = false;
             this.ShowInTaskbar = false;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "AysncRAT | Chat";
+            this.Text = "AsyncRAT | 聊天";
             this.TopMost = true;
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.FormChat_FormClosing);
             this.ResumeLayout(false);

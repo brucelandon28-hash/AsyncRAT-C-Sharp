@@ -1,4 +1,4 @@
-﻿namespace Server.Forms
+namespace Server.Forms
 {
     partial class FormBlockClients
     {
@@ -50,7 +50,7 @@
             this.groupBox1.Size = new System.Drawing.Size(424, 355);
             this.groupBox1.TabIndex = 4;
             this.groupBox1.TabStop = false;
-            this.groupBox1.Text = "Block By HWID or IP";
+            this.groupBox1.Text = "通过HWID或IP屏蔽";
             // 
             // listBlocked
             // 
@@ -90,7 +90,7 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(135, 20);
             this.label1.TabIndex = 1;
-            this.label1.Text = "Insert HWID or IP";
+            this.label1.Text = "输入HWID或IP";
             // 
             // txtBlock
             // 
@@ -108,7 +108,7 @@
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FormBlockClients";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "Block Clients | AsyncRAT";
+            this.Text = "屏蔽客户端 | AsyncRAT";
             this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.FormBlockClients_FormClosed);
             this.Load += new System.EventHandler(this.FormBlockClients_Load);
             this.groupBox1.ResumeLayout(false);

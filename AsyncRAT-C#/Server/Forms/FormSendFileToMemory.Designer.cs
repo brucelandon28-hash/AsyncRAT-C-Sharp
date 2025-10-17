@@ -1,4 +1,4 @@
-﻿namespace Server
+namespace Server
 {
     partial class FormSendFileToMemory
     {
@@ -57,7 +57,7 @@
             this.groupBox1.Size = new System.Drawing.Size(319, 183);
             this.groupBox1.TabIndex = 0;
             this.groupBox1.TabStop = false;
-            this.groupBox1.Text = "Load in memory";
+            this.groupBox1.Text = "加载到内存";
             // 
             // button1
             // 
@@ -65,7 +65,7 @@
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(201, 30);
             this.button1.TabIndex = 1;
-            this.button1.Text = "Browser";
+            this.button1.Text = "浏览";
             this.button1.UseVisualStyleBackColor = true;
             this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
@@ -76,7 +76,7 @@
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(38, 20);
             this.label2.TabIndex = 1;
-            this.label2.Text = "File:";
+            this.label2.Text = "文件:";
             // 
             // label3
             // 
@@ -85,7 +85,7 @@
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(73, 20);
             this.label3.TabIndex = 1;
-            this.label3.Text = "Injection:";
+            this.label3.Text = "注入:";
             this.label3.Visible = false;
             // 
             // label1
@@ -95,7 +95,7 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(47, 20);
             this.label1.TabIndex = 1;
-            this.label1.Text = "Type:";
+            this.label1.Text = "类型:";
             // 
             // comboBox2
             // 
@@ -132,7 +132,7 @@
             this.button2.Name = "button2";
             this.button2.Size = new System.Drawing.Size(88, 30);
             this.button2.TabIndex = 1;
-            this.button2.Text = "OK";
+            this.button2.Text = "确定";
             this.button2.UseVisualStyleBackColor = true;
             this.button2.Click += new System.EventHandler(this.button2_Click);
             // 
@@ -160,7 +160,7 @@
             this.button3.Name = "button3";
             this.button3.Size = new System.Drawing.Size(88, 30);
             this.button3.TabIndex = 3;
-            this.button3.Text = "CANCEL";
+            this.button3.Text = "取消";
             this.button3.UseVisualStyleBackColor = true;
             this.button3.Click += new System.EventHandler(this.Button3_Click);
             // 
@@ -179,7 +179,7 @@
             this.MinimizeBox = false;
             this.Name = "FormSendFileToMemory";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "Load In Memory";
+            this.Text = "加载到内存";
             this.Load += new System.EventHandler(this.SendFileToMemory_Load);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();

@@ -1,4 +1,4 @@
-﻿namespace Server.Forms
+namespace Server.Forms
 {
     partial class FormMiner
     {
@@ -57,7 +57,7 @@
             this.groupBox1.Size = new System.Drawing.Size(840, 236);
             this.groupBox1.TabIndex = 0;
             this.groupBox1.TabStop = false;
-            this.groupBox1.Text = "Settings";
+            this.groupBox1.Text = "设置";
             // 
             // label4
             // 
@@ -66,7 +66,7 @@
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(73, 20);
             this.label4.TabIndex = 6;
-            this.label4.Text = "Injection:";
+            this.label4.Text = "注入:";
             // 
             // comboInjection
             // 
@@ -88,7 +88,7 @@
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(78, 20);
             this.label3.TabIndex = 5;
-            this.label3.Text = "Password";
+            this.label3.Text = "密码";
             // 
             // txtPass
             // 
@@ -106,7 +106,7 @@
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(53, 20);
             this.label2.TabIndex = 3;
-            this.label2.Text = "Wallet";
+            this.label2.Text = "钱包";
             // 
             // label1
             // 
@@ -115,7 +115,7 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(73, 20);
             this.label1.TabIndex = 1;
-            this.label1.Text = "Pool:Port";
+            this.label1.Text = "矿池:端口";
             // 
             // btnOK
             // 
@@ -123,7 +123,7 @@
             this.btnOK.Name = "btnOK";
             this.btnOK.Size = new System.Drawing.Size(840, 58);
             this.btnOK.TabIndex = 1;
-            this.btnOK.Text = "OK";
+            this.btnOK.Text = "确定";
             this.btnOK.UseVisualStyleBackColor = true;
             this.btnOK.Click += new System.EventHandler(this.BtnOK_Click);
             // 
@@ -155,7 +155,7 @@
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FormMiner";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "XMR Miner | AsyncRAT";
+            this.Text = "XMR矿机 | AsyncRAT";
             this.Load += new System.EventHandler(this.FormMiner_Load);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();

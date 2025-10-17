@@ -1,4 +1,4 @@
-﻿namespace Server.Forms
+namespace Server.Forms
 {
     partial class FormAbout
     {
@@ -59,7 +59,7 @@
             this.Name = "FormAbout";
             this.ShowInTaskbar = false;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "AsyncRAT | About";
+            this.Text = "AsyncRAT | 关于";
             this.ResumeLayout(false);
 
         }

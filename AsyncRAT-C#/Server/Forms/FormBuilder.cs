@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Windows.Forms;
 using Server.Helper;
 using System.Text;
@@ -52,13 +52,13 @@ namespace Server.Forms
         {
             if (checkBox1.Checked)
             {
-                checkBox1.Text = "ON";
+                checkBox1.Text = "开启";
                 textFilename.Enabled = true;
                 comboBoxFolder.Enabled = true;
             }
             else
             {
-                checkBox1.Text = "OFF";
+                checkBox1.Text = "关闭";
                 textFilename.Enabled = false;
                 comboBoxFolder.Enabled = false;
             }
@@ -221,7 +221,7 @@ namespace Server.Forms
                         {
                             IconInjector.InjectIcon(saveFileDialog1.FileName, txtIcon.Text);
                         }
-                        MessageBox.Show("Done!", "AsyncRAT | Builder", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        MessageBox.Show("完成!", "AsyncRAT | 生成器", MessageBoxButtons.OK, MessageBoxIcon.Information);
                         SaveSettings();
                         this.Close();
                     }
@@ -229,7 +229,7 @@ namespace Server.Forms
             }
             catch (Exception ex)
             {
-                MessageBox.Show(ex.Message, "AsyncRAT | Builder", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(ex.Message, "AsyncRAT | 生成器", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 asmDef?.Dispose();
                 btnBuild.Enabled = true;
 

@@ -1,4 +1,4 @@
-﻿namespace Server.Forms
+namespace Server.Forms
 {
     partial class FormDotNetEditor
     {
@@ -73,7 +73,7 @@
             this.button3.Name = "button3";
             this.button3.Size = new System.Drawing.Size(95, 43);
             this.button3.TabIndex = 8;
-            this.button3.Text = "Test";
+            this.button3.Text = "测试";
             this.button3.UseVisualStyleBackColor = true;
             this.button3.Click += new System.EventHandler(this.Button3_Click);
             // 
@@ -83,7 +83,7 @@
             this.button2.Name = "button2";
             this.button2.Size = new System.Drawing.Size(95, 43);
             this.button2.TabIndex = 7;
-            this.button2.Text = "Reset";
+            this.button2.Text = "重置";
             this.button2.UseVisualStyleBackColor = true;
             this.button2.Click += new System.EventHandler(this.Button2_Click);
             // 
@@ -93,7 +93,7 @@
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(95, 43);
             this.button1.TabIndex = 6;
-            this.button1.Text = "Execute";
+            this.button1.Text = "执行";
             this.button1.UseVisualStyleBackColor = true;
             this.button1.Click += new System.EventHandler(this.Button1_Click);
             // 
@@ -104,7 +104,7 @@
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(60, 20);
             this.label3.TabIndex = 5;
-            this.label3.Text = "Helper:";
+            this.label3.Text = "帮助:";
             // 
             // comboHelper
             // 
@@ -126,7 +126,7 @@
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(96, 20);
             this.label2.TabIndex = 3;
-            this.label2.Text = "References:";
+            this.label2.Text = "引用:";
             // 
             // listBoxReferences
             // 
@@ -158,14 +158,14 @@
             // 
             this.addToolStripMenuItem.Name = "addToolStripMenuItem";
             this.addToolStripMenuItem.Size = new System.Drawing.Size(124, 32);
-            this.addToolStripMenuItem.Text = "Add";
+            this.addToolStripMenuItem.Text = "添加";
             this.addToolStripMenuItem.Click += new System.EventHandler(this.AddToolStripMenuItem_Click);
             // 
             // removeToolStripMenuItem
             // 
             this.removeToolStripMenuItem.Name = "removeToolStripMenuItem";
             this.removeToolStripMenuItem.Size = new System.Drawing.Size(124, 32);
-            this.removeToolStripMenuItem.Text = "Remove";
+            this.removeToolStripMenuItem.Text = "移除";
             this.removeToolStripMenuItem.Click += new System.EventHandler(this.RemoveToolStripMenuItem_Click);
             // 
             // label1
@@ -175,7 +175,7 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(85, 20);
             this.label1.TabIndex = 1;
-            this.label1.Text = "Language:";
+            this.label1.Text = "语言:";
             // 
             // comboLang
             // 
@@ -262,7 +262,7 @@
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FormDotNetEditor";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "Dot Net Editor";
+            this.Text = ".NET代码编辑器";
             this.Load += new System.EventHandler(this.FormDotNetEditor_Load);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();

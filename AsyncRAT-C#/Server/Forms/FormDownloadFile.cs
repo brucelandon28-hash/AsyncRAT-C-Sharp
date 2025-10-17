@@ -1,4 +1,4 @@
-﻿using Server.Connection;
+using Server.Connection;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -39,7 +39,7 @@ namespace Server.Forms
                 labelsize.Text = $"{Methods.BytesToString(FileSize)} \\ {Methods.BytesToString(Client.BytesRecevied)}";
                 if (Client.BytesRecevied >= FileSize)
                 {
-                    labelsize.Text = "Downloaded";
+                    labelsize.Text = "下载完成";
                     labelsize.ForeColor = Color.Green;
                     timer1.Stop();
                 }
@@ -49,7 +49,7 @@ namespace Server.Forms
                 labelsize.Text = $"{Methods.BytesToString(FileSize)} \\ {Methods.BytesToString(BytesSent)}";
                 if (BytesSent >= FileSize)
                 {
-                    labelsize.Text = "Uploaded";
+                    labelsize.Text = "上传完成";
                     labelsize.ForeColor = Color.Green;
                     timer1.Stop();
                 }
@@ -102,7 +102,7 @@ namespace Server.Forms
                     Client?.Disconnected();
                     Program.form1.BeginInvoke((MethodInvoker)(() =>
                     {
-                        labelsize.Text = "Error";
+                        labelsize.Text = "错误";
                         labelsize.ForeColor = Color.Red;
                     }));
                 }

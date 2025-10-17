@@ -1,4 +1,4 @@
-﻿namespace Server.Forms
+namespace Server.Forms
 {
     partial class FormWebcam
     {
@@ -122,7 +122,7 @@
             this.labelWait.Name = "labelWait";
             this.labelWait.Size = new System.Drawing.Size(78, 29);
             this.labelWait.TabIndex = 6;
-            this.labelWait.Text = "Wait...";
+            this.labelWait.Text = "请稍候...";
             // 
             // label1
             // 
@@ -131,7 +131,7 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(78, 20);
             this.label1.TabIndex = 8;
-            this.label1.Text = "QUALITY";
+            this.label1.Text = "质量";
             // 
             // numericUpDown1
             // 
@@ -169,7 +169,7 @@
             this.Controls.Add(this.panel1);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FormWebcam";
-            this.Text = "FormWebcam";
+            this.Text = "摄像头";
             this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.FormWebcam_FormClosed);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();

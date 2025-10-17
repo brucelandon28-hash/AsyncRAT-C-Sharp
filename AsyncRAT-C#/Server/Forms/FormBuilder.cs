@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Windows.Forms;
 using Server.Helper;
 using System.Text;
@@ -221,7 +221,7 @@ namespace Server.Forms
                         {
                             IconInjector.InjectIcon(saveFileDialog1.FileName, txtIcon.Text);
                         }
-                        MessageBox.Show("Done!", "AsyncRAT | Builder", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        MessageBox.Show("完成!", "AsyncRAT | 生成器", MessageBoxButtons.OK, MessageBoxIcon.Information);
                         SaveSettings();
                         this.Close();
                     }

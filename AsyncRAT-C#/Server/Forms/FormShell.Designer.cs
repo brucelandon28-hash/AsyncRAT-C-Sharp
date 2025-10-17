@@ -1,4 +1,4 @@
-﻿namespace Server.Forms
+namespace Server.Forms
 {
     partial class FormShell
     {
@@ -90,7 +90,7 @@
             this.Controls.Add(this.panel1);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FormShell";
-            this.Text = "Remote Shell";
+            this.Text = "远程命令行";
             this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.FormShell_FormClosed);
             this.ResumeLayout(false);
             this.PerformLayout();

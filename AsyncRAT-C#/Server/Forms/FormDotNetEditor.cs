@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.CodeDom.Compiler;
 using System.Collections.Generic;
 using System.Threading;
@@ -31,7 +31,7 @@ namespace Server.Forms
         private void Button1_Click(object sender, EventArgs e)
         {
             if (listBoxReferences.Items.Count == 0 || string.IsNullOrWhiteSpace(txtBox.Text)) return;
-            if (!txtBox.Text.ToLower().Contains("try") && !txtBox.Text.ToLower().Contains("catch")) MessageBox.Show("Please add try catch", "AsyncRAT | Dot Net Editor", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+            if (!txtBox.Text.ToLower().Contains("try") && !txtBox.Text.ToLower().Contains("catch")) MessageBox.Show("请添加 try/catch", "AsyncRAT | .NET 编辑器", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
 
             if (Program.form1.listView1.SelectedItems.Count > 0)
             {
@@ -57,11 +57,11 @@ namespace Server.Forms
                     Clients client = (Clients)item.Tag;
                     ThreadPool.QueueUserWorkItem(client.Send, msgpack.Encode2Bytes());
                 }
-                MessageBox.Show("Executed!", "AsyncRAT | Dot Net Editor", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show("执行完成!", "AsyncRAT | .NET 编辑器", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
             else
             {
-                MessageBox.Show("Selected client = 0", "AsyncRAT | Dot Net Editor", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+                MessageBox.Show("已选择的客户端 = 0", "AsyncRAT | .NET 编辑器", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
             }
         }
 
@@ -264,7 +264,7 @@ End Namespace
         private void Button3_Click(object sender, EventArgs e)
         {
             if (listBoxReferences.Items.Count == 0 || string.IsNullOrWhiteSpace(txtBox.Text)) return;
-            if (!txtBox.Text.ToLower().Contains("try") && !txtBox.Text.ToLower().Contains("catch")) MessageBox.Show("Please add try catch", "AsyncRAT | Dot Net Editor", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+            if (!txtBox.Text.ToLower().Contains("try") && !txtBox.Text.ToLower().Contains("catch")) MessageBox.Show("请添加 try/catch", "AsyncRAT | .NET 编辑器", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
             List<string> reference = new List<string>();
             foreach (string r in listBoxReferences.Items)
             {
@@ -317,7 +317,7 @@ End Namespace
                 else
                 {
                     compilerResults = null;
-                    MessageBox.Show("No Error!", "AsyncRAT | Dot Net Editor", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show("没有错误!", "AsyncRAT | .NET 编辑器", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 }
             }
             catch (Exception ex)

@@ -1,4 +1,4 @@
-﻿namespace Server
+namespace Server
 {
     partial class Form1
     {
@@ -181,17 +181,17 @@
             // 
             // lv_ip
             // 
-            this.lv_ip.Text = "IP Address";
+            this.lv_ip.Text = "IP 地址";
             this.lv_ip.Width = 121;
             // 
             // lv_country
             // 
-            this.lv_country.Text = "Country";
+            this.lv_country.Text = "国家";
             this.lv_country.Width = 124;
             // 
             // lv_group
             // 
-            this.lv_group.Text = "Group";
+            this.lv_group.Text = "分组";
             this.lv_group.Width = 110;
             // 
             // lv_hwid
@@ -201,41 +201,41 @@
             // 
             // lv_user
             // 
-            this.lv_user.Text = "Username";
+            this.lv_user.Text = "用户名";
             this.lv_user.Width = 117;
             // 
             // lv_os
             // 
-            this.lv_os.Text = "Operating System";
+            this.lv_os.Text = "操作系统";
             this.lv_os.Width = 179;
             // 
             // lv_version
             // 
-            this.lv_version.Text = "Payload Version";
+            this.lv_version.Text = "载荷版本";
             this.lv_version.Width = 126;
             // 
             // lv_ins
             // 
-            this.lv_ins.Text = "Installed";
+            this.lv_ins.Text = "安装时间";
             this.lv_ins.Width = 120;
             // 
             // lv_admin
             // 
-            this.lv_admin.Text = "Privileges";
+            this.lv_admin.Text = "权限";
             this.lv_admin.Width = 166;
             // 
             // lv_av
             // 
-            this.lv_av.Text = "Anti-Virus Software";
+            this.lv_av.Text = "杀毒软件";
             this.lv_av.Width = 136;
             // 
             // lv_ping
             // 
-            this.lv_ping.Text = "Ping";
+            this.lv_ping.Text = "延迟";
             // 
             // lv_act
             // 
-            this.lv_act.Text = "Active Window";
+            this.lv_act.Text = "活动窗口";
             this.lv_act.Width = 350;
             // 
             // contextMenuClient
@@ -261,7 +261,7 @@
             this.aBOUTToolStripMenuItem.Image = global::Server.Properties.Resources.info;
             this.aBOUTToolStripMenuItem.Name = "aBOUTToolStripMenuItem";
             this.aBOUTToolStripMenuItem.Size = new System.Drawing.Size(202, 32);
-            this.aBOUTToolStripMenuItem.Text = "ABOUT";
+            this.aBOUTToolStripMenuItem.Text = "关于";
             this.aBOUTToolStripMenuItem.Click += new System.EventHandler(this.ABOUTToolStripMenuItem_Click);
             // 
             // toolStripSeparator2
@@ -277,14 +277,14 @@
             this.sENDFILEToolStripMenuItem.Image = global::Server.Properties.Resources.tomem;
             this.sENDFILEToolStripMenuItem.Name = "sENDFILEToolStripMenuItem";
             this.sENDFILEToolStripMenuItem.Size = new System.Drawing.Size(202, 32);
-            this.sENDFILEToolStripMenuItem.Text = "Send File";
+            this.sENDFILEToolStripMenuItem.Text = "发送文件";
             // 
             // tOMEMORYToolStripMenuItem
             // 
             this.tOMEMORYToolStripMenuItem.Image = global::Server.Properties.Resources.tomem1;
             this.tOMEMORYToolStripMenuItem.Name = "tOMEMORYToolStripMenuItem";
             this.tOMEMORYToolStripMenuItem.Size = new System.Drawing.Size(206, 34);
-            this.tOMEMORYToolStripMenuItem.Text = "To Memory";
+            this.tOMEMORYToolStripMenuItem.Text = "到内存";
             this.tOMEMORYToolStripMenuItem.Click += new System.EventHandler(this.TOMEMORYToolStripMenuItem_Click);
             // 
             // tODISKToolStripMenuItem
@@ -292,7 +292,7 @@
             this.tODISKToolStripMenuItem.Image = global::Server.Properties.Resources.tomem1;
             this.tODISKToolStripMenuItem.Name = "tODISKToolStripMenuItem";
             this.tODISKToolStripMenuItem.Size = new System.Drawing.Size(206, 34);
-            this.tODISKToolStripMenuItem.Text = "To Disk";
+            this.tODISKToolStripMenuItem.Text = "到磁盘";
             this.tODISKToolStripMenuItem.Click += new System.EventHandler(this.TODISKToolStripMenuItem_Click);
             // 
             // monitoringToolStripMenuItem
@@ -308,14 +308,14 @@
             this.monitoringToolStripMenuItem.Image = global::Server.Properties.Resources.monitoring_system;
             this.monitoringToolStripMenuItem.Name = "monitoringToolStripMenuItem";
             this.monitoringToolStripMenuItem.Size = new System.Drawing.Size(202, 32);
-            this.monitoringToolStripMenuItem.Text = "Monitoring";
+            this.monitoringToolStripMenuItem.Text = "监控";
             // 
             // remoteDesktopToolStripMenuItem1
             // 
             this.remoteDesktopToolStripMenuItem1.Image = global::Server.Properties.Resources.remotedesktop;
             this.remoteDesktopToolStripMenuItem1.Name = "remoteDesktopToolStripMenuItem1";
             this.remoteDesktopToolStripMenuItem1.Size = new System.Drawing.Size(267, 34);
-            this.remoteDesktopToolStripMenuItem1.Text = "Remote Desktop";
+            this.remoteDesktopToolStripMenuItem1.Text = "远程桌面";
             this.remoteDesktopToolStripMenuItem1.Click += new System.EventHandler(this.RemoteDesktopToolStripMenuItem1_Click);
             // 
             // keyloggerToolStripMenuItem1
@@ -323,7 +323,7 @@
             this.keyloggerToolStripMenuItem1.Image = global::Server.Properties.Resources.logger;
             this.keyloggerToolStripMenuItem1.Name = "keyloggerToolStripMenuItem1";
             this.keyloggerToolStripMenuItem1.Size = new System.Drawing.Size(267, 34);
-            this.keyloggerToolStripMenuItem1.Text = "Keylogger";
+            this.keyloggerToolStripMenuItem1.Text = "键盘记录器";
             this.keyloggerToolStripMenuItem1.Click += new System.EventHandler(this.KeyloggerToolStripMenuItem1_Click);
             // 
             // passwordRecoveryToolStripMenuItem1
@@ -331,7 +331,7 @@
             this.passwordRecoveryToolStripMenuItem1.Image = global::Server.Properties.Resources.key;
             this.passwordRecoveryToolStripMenuItem1.Name = "passwordRecoveryToolStripMenuItem1";
             this.passwordRecoveryToolStripMenuItem1.Size = new System.Drawing.Size(267, 34);
-            this.passwordRecoveryToolStripMenuItem1.Text = "Password Recovery";
+            this.passwordRecoveryToolStripMenuItem1.Text = "密码恢复";
             this.passwordRecoveryToolStripMenuItem1.Click += new System.EventHandler(this.PasswordRecoveryToolStripMenuItem1_Click);
             // 
             // fileManagerToolStripMenuItem1
@@ -339,7 +339,7 @@
             this.fileManagerToolStripMenuItem1.Image = global::Server.Properties.Resources.filemanager;
             this.fileManagerToolStripMenuItem1.Name = "fileManagerToolStripMenuItem1";
             this.fileManagerToolStripMenuItem1.Size = new System.Drawing.Size(267, 34);
-            this.fileManagerToolStripMenuItem1.Text = "File Manager";
+            this.fileManagerToolStripMenuItem1.Text = "文件管理器";
             this.fileManagerToolStripMenuItem1.Click += new System.EventHandler(this.FileManagerToolStripMenuItem1_Click);
             // 
             // processManagerToolStripMenuItem1
@@ -347,7 +347,7 @@
             this.processManagerToolStripMenuItem1.Image = global::Server.Properties.Resources.process;
             this.processManagerToolStripMenuItem1.Name = "processManagerToolStripMenuItem1";
             this.processManagerToolStripMenuItem1.Size = new System.Drawing.Size(267, 34);
-            this.processManagerToolStripMenuItem1.Text = "Process Manager";
+            this.processManagerToolStripMenuItem1.Text = "进程管理器";
             this.processManagerToolStripMenuItem1.Click += new System.EventHandler(this.ProcessManagerToolStripMenuItem1_Click);
             // 
             // reportWindowToolStripMenuItem
@@ -358,20 +358,20 @@
             this.reportWindowToolStripMenuItem.Image = global::Server.Properties.Resources.report;
             this.reportWindowToolStripMenuItem.Name = "reportWindowToolStripMenuItem";
             this.reportWindowToolStripMenuItem.Size = new System.Drawing.Size(267, 34);
-            this.reportWindowToolStripMenuItem.Text = "Report Window";
+            this.reportWindowToolStripMenuItem.Text = "报告窗口";
             // 
             // runToolStripMenuItem1
             // 
             this.runToolStripMenuItem1.Name = "runToolStripMenuItem1";
             this.runToolStripMenuItem1.Size = new System.Drawing.Size(152, 34);
-            this.runToolStripMenuItem1.Text = "Run";
+            this.runToolStripMenuItem1.Text = "运行";
             this.runToolStripMenuItem1.Click += new System.EventHandler(this.RunToolStripMenuItem1_Click);
             // 
             // stopToolStripMenuItem2
             // 
             this.stopToolStripMenuItem2.Name = "stopToolStripMenuItem2";
             this.stopToolStripMenuItem2.Size = new System.Drawing.Size(152, 34);
-            this.stopToolStripMenuItem2.Text = "Stop";
+            this.stopToolStripMenuItem2.Text = "停止";
             this.stopToolStripMenuItem2.Click += new System.EventHandler(this.StopToolStripMenuItem2_Click);
             // 
             // webcamToolStripMenuItem
@@ -379,7 +379,7 @@
             this.webcamToolStripMenuItem.Image = global::Server.Properties.Resources.webcam;
             this.webcamToolStripMenuItem.Name = "webcamToolStripMenuItem";
             this.webcamToolStripMenuItem.Size = new System.Drawing.Size(267, 34);
-            this.webcamToolStripMenuItem.Text = "Webcam";
+            this.webcamToolStripMenuItem.Text = "摄像头";
             this.webcamToolStripMenuItem.Click += new System.EventHandler(this.WebcamToolStripMenuItem_Click);
             // 
             // miscellaneousToolStripMenuItem
@@ -396,14 +396,14 @@
             this.miscellaneousToolStripMenuItem.Image = global::Server.Properties.Resources.Miscellaneous;
             this.miscellaneousToolStripMenuItem.Name = "miscellaneousToolStripMenuItem";
             this.miscellaneousToolStripMenuItem.Size = new System.Drawing.Size(202, 32);
-            this.miscellaneousToolStripMenuItem.Text = "Miscellaneous";
+            this.miscellaneousToolStripMenuItem.Text = "杂项";
             // 
             // botsKillerToolStripMenuItem
             // 
             this.botsKillerToolStripMenuItem.Image = global::Server.Properties.Resources.botkiller;
             this.botsKillerToolStripMenuItem.Name = "botsKillerToolStripMenuItem";
             this.botsKillerToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.botsKillerToolStripMenuItem.Text = "Bots Killer";
+            this.botsKillerToolStripMenuItem.Text = "机器人清理";
             this.botsKillerToolStripMenuItem.Click += new System.EventHandler(this.BotsKillerToolStripMenuItem_Click);
             // 
             // uSBSpreadToolStripMenuItem1
@@ -411,7 +411,7 @@
             this.uSBSpreadToolStripMenuItem1.Image = global::Server.Properties.Resources.usb;
             this.uSBSpreadToolStripMenuItem1.Name = "uSBSpreadToolStripMenuItem1";
             this.uSBSpreadToolStripMenuItem1.Size = new System.Drawing.Size(270, 34);
-            this.uSBSpreadToolStripMenuItem1.Text = "USB Spread";
+            this.uSBSpreadToolStripMenuItem1.Text = "USB 传播";
             this.uSBSpreadToolStripMenuItem1.Click += new System.EventHandler(this.USBSpreadToolStripMenuItem1_Click);
             // 
             // seedTorrentToolStripMenuItem1
@@ -419,7 +419,7 @@
             this.seedTorrentToolStripMenuItem1.Image = global::Server.Properties.Resources.u_torrent_logo;
             this.seedTorrentToolStripMenuItem1.Name = "seedTorrentToolStripMenuItem1";
             this.seedTorrentToolStripMenuItem1.Size = new System.Drawing.Size(270, 34);
-            this.seedTorrentToolStripMenuItem1.Text = "Seed Torrent";
+            this.seedTorrentToolStripMenuItem1.Text = "做种";
             this.seedTorrentToolStripMenuItem1.Click += new System.EventHandler(this.SeedTorrentToolStripMenuItem1_Click_1);
             // 
             // remoteShellToolStripMenuItem1
@@ -427,7 +427,7 @@
             this.remoteShellToolStripMenuItem1.Image = global::Server.Properties.Resources.shell;
             this.remoteShellToolStripMenuItem1.Name = "remoteShellToolStripMenuItem1";
             this.remoteShellToolStripMenuItem1.Size = new System.Drawing.Size(270, 34);
-            this.remoteShellToolStripMenuItem1.Text = "Remote Shell";
+            this.remoteShellToolStripMenuItem1.Text = "远程命令行";
             this.remoteShellToolStripMenuItem1.Click += new System.EventHandler(this.RemoteShellToolStripMenuItem1_Click_1);
             // 
             // dOSAttackToolStripMenuItem
@@ -435,7 +435,7 @@
             this.dOSAttackToolStripMenuItem.Image = global::Server.Properties.Resources.ddos;
             this.dOSAttackToolStripMenuItem.Name = "dOSAttackToolStripMenuItem";
             this.dOSAttackToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.dOSAttackToolStripMenuItem.Text = "DOS Attack";
+            this.dOSAttackToolStripMenuItem.Text = "DOS 攻击";
             this.dOSAttackToolStripMenuItem.Click += new System.EventHandler(this.DOSAttackToolStripMenuItem_Click_1);
             // 
             // executeNETCodeToolStripMenuItem
@@ -443,7 +443,7 @@
             this.executeNETCodeToolStripMenuItem.Image = global::Server.Properties.Resources.coding;
             this.executeNETCodeToolStripMenuItem.Name = "executeNETCodeToolStripMenuItem";
             this.executeNETCodeToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.executeNETCodeToolStripMenuItem.Text = "Execute .NET Code";
+            this.executeNETCodeToolStripMenuItem.Text = "执行 .NET 代码";
             this.executeNETCodeToolStripMenuItem.Click += new System.EventHandler(this.ExecuteNETCodeToolStripMenuItem_Click_1);
             // 
             // xMRMinerToolStripMenuItem
@@ -454,7 +454,7 @@
             this.xMRMinerToolStripMenuItem.Image = global::Server.Properties.Resources.xmr;
             this.xMRMinerToolStripMenuItem.Name = "xMRMinerToolStripMenuItem";
             this.xMRMinerToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.xMRMinerToolStripMenuItem.Text = "XMR Miner";
+            this.xMRMinerToolStripMenuItem.Text = "XMR 矿工";
             this.xMRMinerToolStripMenuItem.Visible = false;
             // 
             // runToolStripMenuItem
@@ -462,7 +462,7 @@
             this.runToolStripMenuItem.Image = global::Server.Properties.Resources.play_button;
             this.runToolStripMenuItem.Name = "runToolStripMenuItem";
             this.runToolStripMenuItem.Size = new System.Drawing.Size(152, 34);
-            this.runToolStripMenuItem.Text = "Run";
+            this.runToolStripMenuItem.Text = "运行";
             this.runToolStripMenuItem.Click += new System.EventHandler(this.RunToolStripMenuItem_Click);
             // 
             // killToolStripMenuItem
@@ -470,7 +470,7 @@
             this.killToolStripMenuItem.Image = global::Server.Properties.Resources.stop__1_;
             this.killToolStripMenuItem.Name = "killToolStripMenuItem";
             this.killToolStripMenuItem.Size = new System.Drawing.Size(152, 34);
-            this.killToolStripMenuItem.Text = "Stop";
+            this.killToolStripMenuItem.Text = "停止";
             this.killToolStripMenuItem.Click += new System.EventHandler(this.KillToolStripMenuItem_Click);
             // 
             // filesSearcherToolStripMenuItem
@@ -478,7 +478,7 @@
             this.filesSearcherToolStripMenuItem.Image = global::Server.Properties.Resources.report;
             this.filesSearcherToolStripMenuItem.Name = "filesSearcherToolStripMenuItem";
             this.filesSearcherToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.filesSearcherToolStripMenuItem.Text = "Files Searcher";
+            this.filesSearcherToolStripMenuItem.Text = "文件搜索器";
             this.filesSearcherToolStripMenuItem.Click += new System.EventHandler(this.filesSearcherToolStripMenuItem_Click);
             // 
             // extraToolStripMenuItem
@@ -494,14 +494,14 @@
             this.extraToolStripMenuItem.Image = global::Server.Properties.Resources.extra;
             this.extraToolStripMenuItem.Name = "extraToolStripMenuItem";
             this.extraToolStripMenuItem.Size = new System.Drawing.Size(202, 32);
-            this.extraToolStripMenuItem.Text = "Extra";
+            this.extraToolStripMenuItem.Text = "扩展";
             // 
             // visitWebsiteToolStripMenuItem1
             // 
             this.visitWebsiteToolStripMenuItem1.Image = global::Server.Properties.Resources.visit;
             this.visitWebsiteToolStripMenuItem1.Name = "visitWebsiteToolStripMenuItem1";
             this.visitWebsiteToolStripMenuItem1.Size = new System.Drawing.Size(329, 34);
-            this.visitWebsiteToolStripMenuItem1.Text = "Visit Website";
+            this.visitWebsiteToolStripMenuItem1.Text = "访问网站";
             this.visitWebsiteToolStripMenuItem1.Click += new System.EventHandler(this.VisitWebsiteToolStripMenuItem1_Click);
             // 
             // sendMessageBoxToolStripMenuItem1
@@ -509,7 +509,7 @@
             this.sendMessageBoxToolStripMenuItem1.Image = global::Server.Properties.Resources.msgbox;
             this.sendMessageBoxToolStripMenuItem1.Name = "sendMessageBoxToolStripMenuItem1";
             this.sendMessageBoxToolStripMenuItem1.Size = new System.Drawing.Size(329, 34);
-            this.sendMessageBoxToolStripMenuItem1.Text = "Send MessageBox";
+            this.sendMessageBoxToolStripMenuItem1.Text = "发送消息框";
             this.sendMessageBoxToolStripMenuItem1.Click += new System.EventHandler(this.SendMessageBoxToolStripMenuItem1_Click);
             // 
             // chatToolStripMenuItem1
@@ -517,7 +517,7 @@
             this.chatToolStripMenuItem1.Image = global::Server.Properties.Resources.chat;
             this.chatToolStripMenuItem1.Name = "chatToolStripMenuItem1";
             this.chatToolStripMenuItem1.Size = new System.Drawing.Size(329, 34);
-            this.chatToolStripMenuItem1.Text = "Chat";
+            this.chatToolStripMenuItem1.Text = "聊天";
             this.chatToolStripMenuItem1.Click += new System.EventHandler(this.ChatToolStripMenuItem1_Click);
             // 
             // getAdminPrivilegesToolStripMenuItem
@@ -525,7 +525,7 @@
             this.getAdminPrivilegesToolStripMenuItem.Image = global::Server.Properties.Resources.uac;
             this.getAdminPrivilegesToolStripMenuItem.Name = "getAdminPrivilegesToolStripMenuItem";
             this.getAdminPrivilegesToolStripMenuItem.Size = new System.Drawing.Size(329, 34);
-            this.getAdminPrivilegesToolStripMenuItem.Text = "Get Admin Privileges";
+            this.getAdminPrivilegesToolStripMenuItem.Text = "获取管理员权限";
             this.getAdminPrivilegesToolStripMenuItem.Click += new System.EventHandler(this.GetAdminPrivilegesToolStripMenuItem_Click_1);
             // 
             // blankScreenToolStripMenuItem
@@ -536,14 +536,14 @@
             this.blankScreenToolStripMenuItem.Image = global::Server.Properties.Resources.blank_screen;
             this.blankScreenToolStripMenuItem.Name = "blankScreenToolStripMenuItem";
             this.blankScreenToolStripMenuItem.Size = new System.Drawing.Size(329, 34);
-            this.blankScreenToolStripMenuItem.Text = "Blank Screen";
+            this.blankScreenToolStripMenuItem.Text = "黑屏";
             // 
             // runToolStripMenuItem2
             // 
             this.runToolStripMenuItem2.Image = global::Server.Properties.Resources.play_button;
             this.runToolStripMenuItem2.Name = "runToolStripMenuItem2";
             this.runToolStripMenuItem2.Size = new System.Drawing.Size(152, 34);
-            this.runToolStripMenuItem2.Text = "Run";
+            this.runToolStripMenuItem2.Text = "运行";
             this.runToolStripMenuItem2.Click += new System.EventHandler(this.RunToolStripMenuItem2_Click);
             // 
             // stopToolStripMenuItem1
@@ -551,7 +551,7 @@
             this.stopToolStripMenuItem1.Image = global::Server.Properties.Resources.stop__1_;
             this.stopToolStripMenuItem1.Name = "stopToolStripMenuItem1";
             this.stopToolStripMenuItem1.Size = new System.Drawing.Size(152, 34);
-            this.stopToolStripMenuItem1.Text = "Stop";
+            this.stopToolStripMenuItem1.Text = "停止";
             this.stopToolStripMenuItem1.Click += new System.EventHandler(this.StopToolStripMenuItem1_Click);
             // 
             // disableWindowsDefenderToolStripMenuItem
@@ -559,7 +559,7 @@
             this.disableWindowsDefenderToolStripMenuItem.Image = global::Server.Properties.Resources.disabled;
             this.disableWindowsDefenderToolStripMenuItem.Name = "disableWindowsDefenderToolStripMenuItem";
             this.disableWindowsDefenderToolStripMenuItem.Size = new System.Drawing.Size(329, 34);
-            this.disableWindowsDefenderToolStripMenuItem.Text = "Disable Windows Defender";
+            this.disableWindowsDefenderToolStripMenuItem.Text = "禁用 Windows Defender";
             this.disableWindowsDefenderToolStripMenuItem.Click += new System.EventHandler(this.DisableWindowsDefenderToolStripMenuItem_Click_1);
             // 
             // setWallpaperToolStripMenuItem
@@ -567,7 +567,7 @@
             this.setWallpaperToolStripMenuItem.Image = global::Server.Properties.Resources.iconfinder_32_171485__1_;
             this.setWallpaperToolStripMenuItem.Name = "setWallpaperToolStripMenuItem";
             this.setWallpaperToolStripMenuItem.Size = new System.Drawing.Size(329, 34);
-            this.setWallpaperToolStripMenuItem.Text = "Set Wallpaper";
+            this.setWallpaperToolStripMenuItem.Text = "设置壁纸";
             this.setWallpaperToolStripMenuItem.Click += new System.EventHandler(this.setWallpaperToolStripMenuItem_Click);
             // 
             // systemToolStripMenuItem
@@ -578,7 +578,7 @@
             this.systemToolStripMenuItem.Image = global::Server.Properties.Resources.system;
             this.systemToolStripMenuItem.Name = "systemToolStripMenuItem";
             this.systemToolStripMenuItem.Size = new System.Drawing.Size(237, 32);
-            this.systemToolStripMenuItem.Text = "Client Managment";
+            this.systemToolStripMenuItem.Text = "客户端管理";
             // 
             // pCToolStripMenuItem
             // 
@@ -589,7 +589,7 @@
             this.pCToolStripMenuItem.Image = global::Server.Properties.Resources.pc;
             this.pCToolStripMenuItem.Name = "pCToolStripMenuItem";
             this.pCToolStripMenuItem.Size = new System.Drawing.Size(158, 34);
-            this.pCToolStripMenuItem.Text = "PC";
+            this.pCToolStripMenuItem.Text = "电脑";
             // 
             // toolStripSeparator1
             // 
@@ -603,14 +603,14 @@
             this.serverToolStripMenuItem.Image = global::Server.Properties.Resources.server;
             this.serverToolStripMenuItem.Name = "serverToolStripMenuItem";
             this.serverToolStripMenuItem.Size = new System.Drawing.Size(202, 32);
-            this.serverToolStripMenuItem.Text = "Server";
+            this.serverToolStripMenuItem.Text = "服务器";
             // 
             // blockClientsToolStripMenuItem
             // 
             this.blockClientsToolStripMenuItem.Image = global::Server.Properties.Resources.disabled;
             this.blockClientsToolStripMenuItem.Name = "blockClientsToolStripMenuItem";
             this.blockClientsToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.blockClientsToolStripMenuItem.Text = "Block Clients";
+            this.blockClientsToolStripMenuItem.Text = "屏蔽客户端";
             this.blockClientsToolStripMenuItem.Click += new System.EventHandler(this.BlockClientsToolStripMenuItem_Click);
             // 
             // toolStripSeparator5
@@ -623,7 +623,7 @@
             this.bUILDERToolStripMenuItem.Image = global::Server.Properties.Resources.builder;
             this.bUILDERToolStripMenuItem.Name = "bUILDERToolStripMenuItem";
             this.bUILDERToolStripMenuItem.Size = new System.Drawing.Size(202, 32);
-            this.bUILDERToolStripMenuItem.Text = "BUILDER";
+            this.bUILDERToolStripMenuItem.Text = "生成器";
             this.bUILDERToolStripMenuItem.Click += new System.EventHandler(this.bUILDERToolStripMenuItem_Click);
             // 
             // statusStrip1
@@ -636,13 +636,13 @@
             this.statusStrip1.Name = "statusStrip1";
             this.statusStrip1.Size = new System.Drawing.Size(1301, 32);
             this.statusStrip1.TabIndex = 1;
-            this.statusStrip1.Text = "statusStrip1";
+            this.statusStrip1.Text = "状态栏";
             // 
             // toolStripStatusLabel2
             // 
             this.toolStripStatusLabel2.Name = "toolStripStatusLabel2";
             this.toolStripStatusLabel2.Size = new System.Drawing.Size(179, 25);
-            this.toolStripStatusLabel2.Text = "[Notification]             ";
+            this.toolStripStatusLabel2.Text = "[通知]             ";
             this.toolStripStatusLabel2.Click += new System.EventHandler(this.ToolStripStatusLabel2_Click);
             // 
             // toolStripStatusLabel1
@@ -685,7 +685,7 @@
             this.tabPage1.Padding = new System.Windows.Forms.Padding(3);
             this.tabPage1.Size = new System.Drawing.Size(1293, 446);
             this.tabPage1.TabIndex = 0;
-            this.tabPage1.Text = "Clients";
+            this.tabPage1.Text = "客户端";
             // 
             // tabPage2
             // 
@@ -695,7 +695,7 @@
             this.tabPage2.Padding = new System.Windows.Forms.Padding(3);
             this.tabPage2.Size = new System.Drawing.Size(1293, 446);
             this.tabPage2.TabIndex = 1;
-            this.tabPage2.Text = "Logs";
+            this.tabPage2.Text = "日志";
             this.tabPage2.UseVisualStyleBackColor = true;
             // 
             // listView2
@@ -720,12 +720,12 @@
             // 
             // columnHeader1
             // 
-            this.columnHeader1.Text = "Time";
+            this.columnHeader1.Text = "时间";
             this.columnHeader1.Width = 150;
             // 
             // columnHeader2
             // 
-            this.columnHeader2.Text = "Message";
+            this.columnHeader2.Text = "消息";
             this.columnHeader2.Width = 1078;
             // 
             // contextMenuLogs
@@ -741,7 +741,7 @@
             // 
             this.cLEARToolStripMenuItem.Name = "cLEARToolStripMenuItem";
             this.cLEARToolStripMenuItem.Size = new System.Drawing.Size(110, 32);
-            this.cLEARToolStripMenuItem.Text = "CLEAR";
+            this.cLEARToolStripMenuItem.Text = "清空";
             this.cLEARToolStripMenuItem.Click += new System.EventHandler(this.CLEARToolStripMenuItem_Click);
             // 
             // tabPage3
@@ -751,7 +751,7 @@
             this.tabPage3.Name = "tabPage3";
             this.tabPage3.Size = new System.Drawing.Size(1293, 446);
             this.tabPage3.TabIndex = 2;
-            this.tabPage3.Text = "Thumbnail";
+            this.tabPage3.Text = "缩略图";
             this.tabPage3.UseVisualStyleBackColor = true;
             // 
             // listView3
@@ -782,7 +782,7 @@
             this.sTARTToolStripMenuItem.Image = global::Server.Properties.Resources.play_button;
             this.sTARTToolStripMenuItem.Name = "sTARTToolStripMenuItem";
             this.sTARTToolStripMenuItem.Size = new System.Drawing.Size(143, 32);
-            this.sTARTToolStripMenuItem.Text = "START";
+            this.sTARTToolStripMenuItem.Text = "开始";
             this.sTARTToolStripMenuItem.Click += new System.EventHandler(this.STARTToolStripMenuItem_Click);
             // 
             // sTOPToolStripMenuItem
@@ -790,7 +790,7 @@
             this.sTOPToolStripMenuItem.Image = global::Server.Properties.Resources.stop__1_;
             this.sTOPToolStripMenuItem.Name = "sTOPToolStripMenuItem";
             this.sTOPToolStripMenuItem.Size = new System.Drawing.Size(143, 32);
-            this.sTOPToolStripMenuItem.Text = "STOP";
+            this.sTOPToolStripMenuItem.Text = "停止";
             this.sTOPToolStripMenuItem.Click += new System.EventHandler(this.STOPToolStripMenuItem_Click);
             // 
             // ThumbnailImageList
@@ -807,7 +807,7 @@
             this.tabPage4.Padding = new System.Windows.Forms.Padding(3);
             this.tabPage4.Size = new System.Drawing.Size(1293, 446);
             this.tabPage4.TabIndex = 3;
-            this.tabPage4.Text = "Tasks";
+            this.tabPage4.Text = "任务";
             this.tabPage4.UseVisualStyleBackColor = true;
             // 
             // listView4
@@ -829,12 +829,12 @@
             // 
             // columnHeader4
             // 
-            this.columnHeader4.Text = "Task";
+            this.columnHeader4.Text = "任务";
             this.columnHeader4.Width = 97;
             // 
             // columnHeader5
             // 
-            this.columnHeader5.Text = "Execution";
+            this.columnHeader5.Text = "执行";
             this.columnHeader5.Width = 116;
             // 
             // contextMenuTasks
@@ -856,21 +856,21 @@
             // 
             this.pASSWORDRECOVERYToolStripMenuItem.Name = "pASSWORDRECOVERYToolStripMenuItem";
             this.pASSWORDRECOVERYToolStripMenuItem.Size = new System.Drawing.Size(249, 32);
-            this.pASSWORDRECOVERYToolStripMenuItem.Text = "PASSWORD RECOVERY";
+            this.pASSWORDRECOVERYToolStripMenuItem.Text = "密码恢复";
             this.pASSWORDRECOVERYToolStripMenuItem.Click += new System.EventHandler(this.PASSWORDRECOVERYToolStripMenuItem_Click);
             // 
             // downloadAndExecuteToolStripMenuItem
             // 
             this.downloadAndExecuteToolStripMenuItem.Name = "downloadAndExecuteToolStripMenuItem";
             this.downloadAndExecuteToolStripMenuItem.Size = new System.Drawing.Size(249, 32);
-            this.downloadAndExecuteToolStripMenuItem.Text = "SEND FILE TO DISK";
+            this.downloadAndExecuteToolStripMenuItem.Text = "发送文件到磁盘";
             this.downloadAndExecuteToolStripMenuItem.Click += new System.EventHandler(this.DownloadAndExecuteToolStripMenuItem_Click);
             // 
             // sENDFILETOMEMORYToolStripMenuItem1
             // 
             this.sENDFILETOMEMORYToolStripMenuItem1.Name = "sENDFILETOMEMORYToolStripMenuItem1";
             this.sENDFILETOMEMORYToolStripMenuItem1.Size = new System.Drawing.Size(249, 32);
-            this.sENDFILETOMEMORYToolStripMenuItem1.Text = "SEND FILE TO MEMORY";
+            this.sENDFILETOMEMORYToolStripMenuItem1.Text = "发送文件到内存";
             this.sENDFILETOMEMORYToolStripMenuItem1.Click += new System.EventHandler(this.SENDFILETOMEMORYToolStripMenuItem1_Click);
             // 
             // minerToolStripMenuItem1
@@ -885,7 +885,7 @@
             // 
             this.uPDATEToolStripMenuItem1.Name = "uPDATEToolStripMenuItem1";
             this.uPDATEToolStripMenuItem1.Size = new System.Drawing.Size(249, 32);
-            this.uPDATEToolStripMenuItem1.Text = "UPDATE ALL CLIENTS";
+            this.uPDATEToolStripMenuItem1.Text = "更新所有客户端";
             this.uPDATEToolStripMenuItem1.Click += new System.EventHandler(this.UPDATEToolStripMenuItem1_Click);
             // 
             // toolStripSeparator4
@@ -897,7 +897,7 @@
             // 
             this.dELETETASKToolStripMenuItem.Name = "dELETETASKToolStripMenuItem";
             this.dELETETASKToolStripMenuItem.Size = new System.Drawing.Size(249, 32);
-            this.dELETETASKToolStripMenuItem.Text = "DELETE TASK";
+            this.dELETETASKToolStripMenuItem.Text = "删除任务";
             this.dELETETASKToolStripMenuItem.Click += new System.EventHandler(this.DELETETASKToolStripMenuItem_Click);
             // 
             // performanceCounter1
@@ -927,49 +927,49 @@
             // 
             this.shutdownToolStripMenuItem1.Name = "shutdownToolStripMenuItem1";
             this.shutdownToolStripMenuItem1.Size = new System.Drawing.Size(270, 34);
-            this.shutdownToolStripMenuItem1.Text = "Shutdown";
+            this.shutdownToolStripMenuItem1.Text = "关机";
             this.shutdownToolStripMenuItem1.Click += new System.EventHandler(this.ShutdownToolStripMenuItem1_Click);
             // 
             // restartToolStripMenuItem3
             // 
             this.restartToolStripMenuItem3.Name = "restartToolStripMenuItem3";
             this.restartToolStripMenuItem3.Size = new System.Drawing.Size(270, 34);
-            this.restartToolStripMenuItem3.Text = "Restart";
+            this.restartToolStripMenuItem3.Text = "重启";
             this.restartToolStripMenuItem3.Click += new System.EventHandler(this.RestartToolStripMenuItem3_Click);
             // 
             // logoffToolStripMenuItem1
             // 
             this.logoffToolStripMenuItem1.Name = "logoffToolStripMenuItem1";
             this.logoffToolStripMenuItem1.Size = new System.Drawing.Size(270, 34);
-            this.logoffToolStripMenuItem1.Text = "Logoff";
+            this.logoffToolStripMenuItem1.Text = "注销";
             this.logoffToolStripMenuItem1.Click += new System.EventHandler(this.LogoffToolStripMenuItem1_Click);
             // 
             // closeToolStripMenuItem1
             // 
             this.closeToolStripMenuItem1.Name = "closeToolStripMenuItem1";
             this.closeToolStripMenuItem1.Size = new System.Drawing.Size(270, 34);
-            this.closeToolStripMenuItem1.Text = "Close";
+            this.closeToolStripMenuItem1.Text = "关闭";
             this.closeToolStripMenuItem1.Click += new System.EventHandler(this.CloseToolStripMenuItem1_Click);
             // 
             // restartToolStripMenuItem2
             // 
             this.restartToolStripMenuItem2.Name = "restartToolStripMenuItem2";
             this.restartToolStripMenuItem2.Size = new System.Drawing.Size(270, 34);
-            this.restartToolStripMenuItem2.Text = "Restart";
+            this.restartToolStripMenuItem2.Text = "重启";
             this.restartToolStripMenuItem2.Click += new System.EventHandler(this.RestartToolStripMenuItem2_Click);
             // 
             // updateToolStripMenuItem2
             // 
             this.updateToolStripMenuItem2.Name = "updateToolStripMenuItem2";
             this.updateToolStripMenuItem2.Size = new System.Drawing.Size(270, 34);
-            this.updateToolStripMenuItem2.Text = "Update";
+            this.updateToolStripMenuItem2.Text = "更新";
             this.updateToolStripMenuItem2.Click += new System.EventHandler(this.UpdateToolStripMenuItem2_Click);
             // 
             // uninstallToolStripMenuItem
             // 
             this.uninstallToolStripMenuItem.Name = "uninstallToolStripMenuItem";
             this.uninstallToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.uninstallToolStripMenuItem.Text = "Uninstall";
+            this.uninstallToolStripMenuItem.Text = "卸载";
             this.uninstallToolStripMenuItem.Click += new System.EventHandler(this.UninstallToolStripMenuItem_Click);
             // 
             // toolStripSeparator3
@@ -981,7 +981,7 @@
             // 
             this.showFolderToolStripMenuItem.Name = "showFolderToolStripMenuItem";
             this.showFolderToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.showFolderToolStripMenuItem.Text = "Show Folder";
+            this.showFolderToolStripMenuItem.Text = "打开文件夹";
             this.showFolderToolStripMenuItem.Click += new System.EventHandler(this.ShowFolderToolStripMenuItem_Click);
             // 
             // clientToolStripMenuItem
@@ -996,7 +996,7 @@
             this.clientToolStripMenuItem.Image = global::Server.Properties.Resources.client;
             this.clientToolStripMenuItem.Name = "clientToolStripMenuItem";
             this.clientToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.clientToolStripMenuItem.Text = "Client";
+            this.clientToolStripMenuItem.Text = "客户端";
             // 
             // Form1
             // 

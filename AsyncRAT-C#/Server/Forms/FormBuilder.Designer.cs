@@ -134,7 +134,7 @@ namespace Server.Forms
             this.groupBox1.Size = new System.Drawing.Size(391, 284);
             this.groupBox1.TabIndex = 1;
             this.groupBox1.TabStop = false;
-            this.groupBox1.Text = "Connection";
+            this.groupBox1.Text = "连接";
             // 
             // btnRemoveIP
             // 
@@ -228,7 +228,7 @@ namespace Server.Forms
             this.chkPastebin.Name = "chkPastebin";
             this.chkPastebin.Size = new System.Drawing.Size(89, 17);
             this.chkPastebin.TabIndex = 9;
-            this.chkPastebin.Text = "Use Pastebin";
+            this.chkPastebin.Text = "使用 Pastebin";
             this.toolTip1.SetToolTip(this.chkPastebin, "IP:PORT .. Example 127.0.0.1:6606");
             this.chkPastebin.UseVisualStyleBackColor = true;
             this.chkPastebin.CheckedChanged += new System.EventHandler(this.CheckBox2_CheckedChanged);
@@ -271,7 +271,7 @@ namespace Server.Forms
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(26, 13);
             this.label2.TabIndex = 3;
-            this.label2.Text = "Port";
+            this.label2.Text = "端口";
             // 
             // groupBox2
             // 
@@ -287,7 +287,7 @@ namespace Server.Forms
             this.groupBox2.Size = new System.Drawing.Size(390, 285);
             this.groupBox2.TabIndex = 7;
             this.groupBox2.TabStop = false;
-            this.groupBox2.Text = "Install";
+            this.groupBox2.Text = "安装";
             // 
             // comboBoxFolder
             // 
@@ -311,7 +311,7 @@ namespace Server.Forms
             this.checkBox1.Name = "checkBox1";
             this.checkBox1.Size = new System.Drawing.Size(46, 17);
             this.checkBox1.TabIndex = 7;
-            this.checkBox1.Text = "OFF";
+            this.checkBox1.Text = "关闭";
             this.checkBox1.UseVisualStyleBackColor = true;
             this.checkBox1.CheckedChanged += new System.EventHandler(this.checkBox1_CheckedChanged);
             // 
@@ -334,7 +334,7 @@ namespace Server.Forms
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(36, 13);
             this.label3.TabIndex = 3;
-            this.label3.Text = "Folder";
+            this.label3.Text = "文件夹";
             // 
             // label4
             // 
@@ -344,7 +344,7 @@ namespace Server.Forms
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(49, 13);
             this.label4.TabIndex = 4;
-            this.label4.Text = "Filename";
+            this.label4.Text = "文件名";
             // 
             // groupBox3
             // 
@@ -364,7 +364,7 @@ namespace Server.Forms
             this.groupBox3.Size = new System.Drawing.Size(390, 285);
             this.groupBox3.TabIndex = 9;
             this.groupBox3.TabStop = false;
-            this.groupBox3.Text = "MISC";
+            this.groupBox3.Text = "杂项";
             // 
             // txtGroup
             // 
@@ -384,7 +384,7 @@ namespace Server.Forms
             this.label17.Name = "label17";
             this.label17.Size = new System.Drawing.Size(36, 13);
             this.label17.TabIndex = 16;
-            this.label17.Text = "Group";
+            this.label17.Text = "分组";
             // 
             // numDelay
             // 
@@ -417,7 +417,7 @@ namespace Server.Forms
             this.label16.Name = "label16";
             this.label16.Size = new System.Drawing.Size(83, 13);
             this.label16.TabIndex = 14;
-            this.label16.Text = "Delay (seconds)";
+            this.label16.Text = "延迟（秒）";
             // 
             // pictureBox1
             // 
@@ -438,7 +438,7 @@ namespace Server.Forms
             this.chkBdos.Name = "chkBdos";
             this.chkBdos.Size = new System.Drawing.Size(98, 17);
             this.chkBdos.TabIndex = 12;
-            this.chkBdos.Text = "Process Critical";
+            this.chkBdos.Text = "关键进程";
             this.chkBdos.UseVisualStyleBackColor = true;
             // 
             // txtMutex
@@ -460,7 +460,7 @@ namespace Server.Forms
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(36, 13);
             this.label5.TabIndex = 10;
-            this.label5.Text = "Mutex";
+            this.label5.Text = "互斥体";
             // 
             // chkAnti
             // 
@@ -470,7 +470,7 @@ namespace Server.Forms
             this.chkAnti.Name = "chkAnti";
             this.chkAnti.Size = new System.Drawing.Size(85, 17);
             this.chkAnti.TabIndex = 9;
-            this.chkAnti.Text = "Anti Analysis";
+            this.chkAnti.Text = "反分析";
             this.chkAnti.UseVisualStyleBackColor = true;
             // 
             // tabControl1
@@ -498,7 +498,7 @@ namespace Server.Forms
             this.tabPage1.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.tabPage1.Size = new System.Drawing.Size(397, 297);
             this.tabPage1.TabIndex = 0;
-            this.tabPage1.Text = "Connection";
+            this.tabPage1.Text = "连接";
             this.tabPage1.UseVisualStyleBackColor = true;
             // 
             // tabPage2
@@ -510,7 +510,7 @@ namespace Server.Forms
             this.tabPage2.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.tabPage2.Size = new System.Drawing.Size(397, 297);
             this.tabPage2.TabIndex = 1;
-            this.tabPage2.Text = "Install";
+            this.tabPage2.Text = "安装";
             this.tabPage2.UseVisualStyleBackColor = true;
             // 
             // tabPage3
@@ -522,7 +522,7 @@ namespace Server.Forms
             this.tabPage3.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.tabPage3.Size = new System.Drawing.Size(397, 297);
             this.tabPage3.TabIndex = 2;
-            this.tabPage3.Text = "Misc";
+            this.tabPage3.Text = "杂项";
             this.tabPage3.UseVisualStyleBackColor = true;
             // 
             // tabPage4
@@ -534,7 +534,7 @@ namespace Server.Forms
             this.tabPage4.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.tabPage4.Size = new System.Drawing.Size(397, 297);
             this.tabPage4.TabIndex = 3;
-            this.tabPage4.Text = "Assembly";
+            this.tabPage4.Text = "程序集";
             this.tabPage4.UseVisualStyleBackColor = true;
             // 
             // groupBox4
@@ -564,7 +564,7 @@ namespace Server.Forms
             this.groupBox4.Size = new System.Drawing.Size(390, 285);
             this.groupBox4.TabIndex = 8;
             this.groupBox4.TabStop = false;
-            this.groupBox4.Text = "Assembly Information";
+            this.groupBox4.Text = "程序集信息";
             // 
             // btnClone
             // 
@@ -574,7 +574,7 @@ namespace Server.Forms
             this.btnClone.Name = "btnClone";
             this.btnClone.Size = new System.Drawing.Size(69, 25);
             this.btnClone.TabIndex = 21;
-            this.btnClone.Text = "Clone";
+            this.btnClone.Text = "克隆";
             this.btnClone.UseVisualStyleBackColor = true;
             this.btnClone.Click += new System.EventHandler(this.BtnClone_Click);
             // 
@@ -586,7 +586,7 @@ namespace Server.Forms
             this.btnAssembly.Name = "btnAssembly";
             this.btnAssembly.Size = new System.Drawing.Size(59, 17);
             this.btnAssembly.TabIndex = 20;
-            this.btnAssembly.Text = "Enable";
+            this.btnAssembly.Text = "启用";
             this.btnAssembly.UseVisualStyleBackColor = true;
             this.btnAssembly.CheckedChanged += new System.EventHandler(this.BtnAssembly_CheckedChanged);
             // 
@@ -664,7 +664,7 @@ namespace Server.Forms
             this.label14.Name = "label14";
             this.label14.Size = new System.Drawing.Size(85, 13);
             this.label14.TabIndex = 13;
-            this.label14.Text = "Product Version:";
+            this.label14.Text = "产品版本:";
             // 
             // label13
             // 
@@ -674,7 +674,7 @@ namespace Server.Forms
             this.label13.Name = "label13";
             this.label13.Size = new System.Drawing.Size(64, 13);
             this.label13.TabIndex = 12;
-            this.label13.Text = "File Version:";
+            this.label13.Text = "文件版本:";
             // 
             // label12
             // 
@@ -684,7 +684,7 @@ namespace Server.Forms
             this.label12.Name = "label12";
             this.label12.Size = new System.Drawing.Size(90, 13);
             this.label12.TabIndex = 11;
-            this.label12.Text = "Original Filename:";
+            this.label12.Text = "原始文件名:";
             // 
             // label11
             // 
@@ -694,7 +694,7 @@ namespace Server.Forms
             this.label11.Name = "label11";
             this.label11.Size = new System.Drawing.Size(66, 13);
             this.label11.TabIndex = 10;
-            this.label11.Text = "Trademarks:";
+            this.label11.Text = "商标:";
             // 
             // label10
             // 
@@ -704,7 +704,7 @@ namespace Server.Forms
             this.label10.Name = "label10";
             this.label10.Size = new System.Drawing.Size(54, 13);
             this.label10.TabIndex = 9;
-            this.label10.Text = "Copyright:";
+            this.label10.Text = "版权:";
             // 
             // label9
             // 
@@ -714,7 +714,7 @@ namespace Server.Forms
             this.label9.Name = "label9";
             this.label9.Size = new System.Drawing.Size(54, 13);
             this.label9.TabIndex = 8;
-            this.label9.Text = "Company:";
+            this.label9.Text = "公司:";
             // 
             // txtDescription
             // 
@@ -735,7 +735,7 @@ namespace Server.Forms
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(63, 13);
             this.label7.TabIndex = 6;
-            this.label7.Text = "Description:";
+            this.label7.Text = "描述:";
             // 
             // txtProduct
             // 
@@ -756,7 +756,7 @@ namespace Server.Forms
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(47, 13);
             this.label8.TabIndex = 4;
-            this.label8.Text = "Product:";
+            this.label8.Text = "产品:";
             // 
             // tabPage5
             // 
@@ -767,7 +767,7 @@ namespace Server.Forms
             this.tabPage5.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.tabPage5.Size = new System.Drawing.Size(397, 297);
             this.tabPage5.TabIndex = 4;
-            this.tabPage5.Text = "Icon";
+            this.tabPage5.Text = "图标";
             this.tabPage5.UseVisualStyleBackColor = true;
             // 
             // groupBox5
@@ -784,7 +784,7 @@ namespace Server.Forms
             this.groupBox5.Size = new System.Drawing.Size(390, 285);
             this.groupBox5.TabIndex = 0;
             this.groupBox5.TabStop = false;
-            this.groupBox5.Text = "Add Icon";
+            this.groupBox5.Text = "添加图标";
             // 
             // chkIcon
             // 
@@ -794,7 +794,7 @@ namespace Server.Forms
             this.chkIcon.Name = "chkIcon";
             this.chkIcon.Size = new System.Drawing.Size(59, 17);
             this.chkIcon.TabIndex = 8;
-            this.chkIcon.Text = "Enable";
+            this.chkIcon.Text = "启用";
             this.chkIcon.UseVisualStyleBackColor = true;
             this.chkIcon.CheckedChanged += new System.EventHandler(this.ChkIcon_CheckedChanged);
             // 
@@ -806,7 +806,7 @@ namespace Server.Forms
             this.label15.Name = "label15";
             this.label15.Size = new System.Drawing.Size(29, 13);
             this.label15.TabIndex = 7;
-            this.label15.Text = "Path";
+            this.label15.Text = "路径";
             // 
             // txtIcon
             // 
@@ -852,7 +852,7 @@ namespace Server.Forms
             this.tabPage6.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.tabPage6.Size = new System.Drawing.Size(397, 297);
             this.tabPage6.TabIndex = 5;
-            this.tabPage6.Text = "Build";
+            this.tabPage6.Text = "构建";
             this.tabPage6.UseVisualStyleBackColor = true;
             // 
             // chkObfu
@@ -863,7 +863,7 @@ namespace Server.Forms
             this.chkObfu.Name = "chkObfu";
             this.chkObfu.Size = new System.Drawing.Size(112, 17);
             this.chkObfu.TabIndex = 2;
-            this.chkObfu.Text = "Simple Obfuscator";
+            this.chkObfu.Text = "简单混淆";
             this.chkObfu.UseVisualStyleBackColor = true;
             // 
             // btnBuild
@@ -873,7 +873,7 @@ namespace Server.Forms
             this.btnBuild.Name = "btnBuild";
             this.btnBuild.Size = new System.Drawing.Size(359, 32);
             this.btnBuild.TabIndex = 1;
-            this.btnBuild.Text = "Build";
+            this.btnBuild.Text = "构建";
             this.btnBuild.UseVisualStyleBackColor = true;
             this.btnBuild.Click += new System.EventHandler(this.BtnBuild_Click);
             // 
@@ -887,7 +887,7 @@ namespace Server.Forms
             this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.Name = "FormBuilder";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "Builder";
+            this.Text = "生成器";
             this.Load += new System.EventHandler(this.Builder_Load);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();

@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Windows.Forms;
 using Server.MessagePack;
 using Server.Connection;
@@ -57,12 +57,12 @@ namespace Server
             {
                 if (!File.Exists(Path.Combine(Application.StartupPath, Path.GetFileName(Application.ExecutablePath) + ".config")))
                 {
-                    MessageBox.Show("Missing " + Path.GetFileName(Application.ExecutablePath) + ".config");
+                    MessageBox.Show("缺少 " + Path.GetFileName(Application.ExecutablePath) + ".config 文件");
                     Environment.Exit(0);
                 }
 
                 if (!File.Exists(Path.Combine(Application.StartupPath, "Stub\\Stub.exe")))
-                    MessageBox.Show("Stub not found! unzip files again and make sure your AV is OFF");
+                    MessageBox.Show("未找到Stub文件！请重新解压文件并确保杀毒软件已关闭");
 
                 if (!Directory.Exists(Path.Combine(Application.StartupPath, "Stub")))
                     Directory.CreateDirectory(Path.Combine(Application.StartupPath, "Stub"));
@@ -484,7 +484,7 @@ namespace Server
                 {
                     ThreadPool.QueueUserWorkItem(client.Send, msgpack.Encode2Bytes());
                 }
-                new HandleLogs().Addmsg("Sending Password Recovery..", Color.Black);
+                new HandleLogs().Addmsg("正在发送密码恢复..", Color.Black);
                 tabControl1.SelectedIndex = 1;
             }
             catch (Exception ex)
@@ -530,7 +530,7 @@ namespace Server
         {
             try
             {
-                string title = Interaction.InputBox("SEND A NOTIFICATION WHEN CLIENT OPEN A SPECIFIC WINDOW", "TITLE", "YouTube, Photoshop, Steam");
+                string title = Interaction.InputBox("当客户端打开特定窗口时发送通知", "标题", "YouTube, Photoshop, Steam");
                 if (string.IsNullOrEmpty(title))
                     return;
                 else
@@ -644,7 +644,7 @@ namespace Server
                 {
                     ThreadPool.QueueUserWorkItem(client.Send, msgpack.Encode2Bytes());
                 }
-                new HandleLogs().Addmsg("Sending Botkiller..", Color.Black);
+                new HandleLogs().Addmsg("正在发送清理机器人..", Color.Black);
                 tabControl1.SelectedIndex = 1;
             }
             catch (Exception ex)
@@ -881,7 +881,7 @@ namespace Server
         {
             try
             {
-                string url = Interaction.InputBox("VISIT WEBSITE", "URL", "https://www.google.com");
+                string url = Interaction.InputBox("访问网站", "网址", "https://www.google.com");
                 if (string.IsNullOrEmpty(url))
                     return;
                 else
@@ -912,7 +912,7 @@ namespace Server
         {
             try
             {
-                string Msgbox = Interaction.InputBox("Message", "Message", "Hello World!");
+                string Msgbox = Interaction.InputBox("消息", "消息", "你好世界！");
                 if (string.IsNullOrEmpty(Msgbox))
                     return;
                 else
@@ -973,7 +973,7 @@ namespace Server
         {
             if (listView1.SelectedItems.Count > 0)
             {
-                DialogResult dialogResult = MessageBox.Show(this, "Popup UAC prompt? ", "AsyncRAT | UAC", MessageBoxButtons.YesNo, MessageBoxIcon.Information);
+                DialogResult dialogResult = MessageBox.Show(this, "弹出UAC提示？ ", "AsyncRAT | UAC", MessageBoxButtons.YesNo, MessageBoxIcon.Information);
                 if (dialogResult == DialogResult.Yes)
                 {
                     try
@@ -1007,7 +1007,7 @@ namespace Server
         {
             if (listView1.SelectedItems.Count > 0)
             {
-                DialogResult dialogResult = MessageBox.Show(this, "Will only execute on clients with administrator privileges!", "AsyncRAT | Disbale Defender", MessageBoxButtons.YesNo, MessageBoxIcon.Information);
+                DialogResult dialogResult = MessageBox.Show(this, "只会在具有管理员权限的客户端上执行！", "AsyncRAT | 禁用Defender", MessageBoxButtons.YesNo, MessageBoxIcon.Information);
                 if (dialogResult == DialogResult.Yes)
                 {
                     try
@@ -1214,7 +1214,7 @@ namespace Server
 
         private void UninstallToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            DialogResult dialogResult = MessageBox.Show(this, "Are you sure you want to unistall", "AsyncRAT | Unistall", MessageBoxButtons.YesNo, MessageBoxIcon.Information);
+            DialogResult dialogResult = MessageBox.Show(this, "您确定要卸载吗", "AsyncRAT | 卸载", MessageBoxButtons.YesNo, MessageBoxIcon.Information);
             if (dialogResult == DialogResult.Yes)
             {
                 try
@@ -1350,7 +1350,7 @@ namespace Server
         private void bUILDERToolStripMenuItem_Click(object sender, EventArgs e)
         {
 #if DEBUG
-            MessageBox.Show("You can't build using a 'debug' version, Please use the 'release' version", "AsyncRAT | Builder", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            MessageBox.Show("您不能使用“debug”版本进行构建，请使用“release”版本", "AsyncRAT | 生成器", MessageBoxButtons.OK, MessageBoxIcon.Error);
             return;
 #endif
             using (FormBuilder formBuilder = new FormBuilder())

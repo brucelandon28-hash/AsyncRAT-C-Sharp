@@ -1,4 +1,4 @@
-﻿namespace Server.Forms
+namespace Server.Forms
 {
     partial class FormPorts
     {
@@ -45,7 +45,7 @@
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(378, 50);
             this.button1.TabIndex = 0;
-            this.button1.Text = "Start AsyncRAT";
+            this.button1.Text = "启动AsyncRAT";
             this.button1.UseVisualStyleBackColor = true;
             this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
@@ -63,7 +63,7 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(46, 20);
             this.label1.TabIndex = 1;
-            this.label1.Text = "Ports";
+            this.label1.Text = "端口";
             // 
             // groupBox1
             // 
@@ -77,7 +77,7 @@
             this.groupBox1.Size = new System.Drawing.Size(401, 198);
             this.groupBox1.TabIndex = 2;
             this.groupBox1.TabStop = false;
-            this.groupBox1.Text = "Settings";
+            this.groupBox1.Text = "设置";
             // 
             // listBox1
             // 
@@ -121,7 +121,7 @@
             this.Name = "FormPorts";
             this.ShowInTaskbar = false;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Ports | AsyncRAT";
+            this.Text = "端口 | AsyncRAT";
             this.TopMost = true;
             this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.PortsFrm_FormClosed);
             this.Load += new System.EventHandler(this.PortsFrm_Load);

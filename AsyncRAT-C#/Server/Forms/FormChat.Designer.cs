@@ -1,4 +1,4 @@
-﻿namespace Server.Forms
+namespace Server.Forms
 {
     partial class FormChat
     {
@@ -74,7 +74,7 @@
             this.Controls.Add(this.richTextBox1);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FormChat";
-            this.Text = "FormChat";
+            this.Text = "聊天";
             this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.FormChat_FormClosed);
             this.Load += new System.EventHandler(this.FormChat_Load);
             this.ResumeLayout(false);

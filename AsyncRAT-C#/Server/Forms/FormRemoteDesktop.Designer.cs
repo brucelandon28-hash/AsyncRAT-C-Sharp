@@ -1,4 +1,4 @@
-﻿namespace Server.Forms
+namespace Server.Forms
 {
     partial class FormRemoteDesktop
     {
@@ -131,7 +131,7 @@
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(51, 13);
             this.label2.TabIndex = 4;
-            this.label2.Text = "SCREEN";
+            this.label2.Text = "屏幕";
             // 
             // numericUpDown2
             // 
@@ -163,7 +163,7 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(53, 13);
             this.label1.TabIndex = 2;
-            this.label1.Text = "QUALITY";
+            this.label1.Text = "质量";
             // 
             // numericUpDown1
             // 
@@ -232,7 +232,7 @@
             this.labelWait.Name = "labelWait";
             this.labelWait.Size = new System.Drawing.Size(53, 20);
             this.labelWait.TabIndex = 3;
-            this.labelWait.Text = "Wait...";
+            this.labelWait.Text = "等待...";
             // 
             // FormRemoteDesktop
             // 
@@ -248,7 +248,7 @@
             this.Margin = new System.Windows.Forms.Padding(2);
             this.MinimumSize = new System.Drawing.Size(442, 300);
             this.Name = "FormRemoteDesktop";
-            this.Text = "RemoteDesktop";
+            this.Text = "远程桌面";
             this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.FormRemoteDesktop_FormClosed);
             this.Load += new System.EventHandler(this.FormRemoteDesktop_Load);
             this.ResizeEnd += new System.EventHandler(this.FormRemoteDesktop_ResizeEnd);

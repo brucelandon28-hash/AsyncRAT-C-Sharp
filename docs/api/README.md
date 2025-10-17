@@ -1,0 +1,208 @@
+# AsyncRAT C# API 文档
+
+本目录为自动生成的公共 API 文档，包含命名空间、类型、方法、属性与字段。
+文档依据 C# 源码中的 `public` 声明与 `/// <summary>` 注释提取。
+
+> 说明：示例代码仅供参考，实际调用需结合上下文与实际类型。
+
+## 命名空间与类型
+- `<global>`
+  - [CodecOption](<global>/CodecOption.md) (enum)
+- `AForge.Video`
+  - [IVideoSource](AForge/Video/IVideoSource.md) (interface)
+  - [NewFrameEventArgs](AForge/Video/NewFrameEventArgs.md) (class)
+  - [ReasonToFinishPlaying](AForge/Video/ReasonToFinishPlaying.md) (enum)
+  - [VideoSourceErrorEventArgs](AForge/Video/VideoSourceErrorEventArgs.md) (class)
+- `AForge.Video.DirectShow`
+  - [CameraControlFlags](AForge/Video/DirectShow/CameraControlFlags.md) (enum)
+  - [CameraControlProperty](AForge/Video/DirectShow/CameraControlProperty.md) (enum)
+  - [FilterCategory](AForge/Video/DirectShow/FilterCategory.md) (class)
+  - [FilterInfo](AForge/Video/DirectShow/FilterInfo.md) (class)
+  - [FilterInfoCollection](AForge/Video/DirectShow/FilterInfoCollection.md) (class)
+  - [PhysicalConnectorType](AForge/Video/DirectShow/PhysicalConnectorType.md) (enum)
+  - [VideoCapabilities](AForge/Video/DirectShow/VideoCapabilities.md) (class)
+  - [VideoCaptureDevice](AForge/Video/DirectShow/VideoCaptureDevice.md) (class)
+  - [VideoInput](AForge/Video/DirectShow/VideoInput.md) (class)
+- `AsyncRAT`
+  - [Program](AsyncRAT/Program.md) (class)
+- `Client`
+  - [Program](Client/Program.md) (class)
+  - [Settings](Client/Settings.md) (class)
+- `Client.Algorithm`
+  - [Aes256](Client/Algorithm/Aes256.md) (class)
+  - [Sha256](Client/Algorithm/Sha256.md) (class)
+- `Client.Connection`
+  - [ClientSocket](Client/Connection/ClientSocket.md) (class)
+- `Client.Handle_Packet`
+  - [Packet](Client/Handle_Packet/Packet.md) (class)
+- `Client.Helper`
+  - [EXECUTION_STATE](Client/Helper/EXECUTION_STATE.md) (enum)
+  - [HwidGen](Client/Helper/HwidGen.md) (class)
+  - [IdSender](Client/Helper/IdSender.md) (class)
+  - [Methods](Client/Helper/Methods.md) (class)
+  - [MutexControl](Client/Helper/MutexControl.md) (class)
+  - [NativeMethods](Client/Helper/NativeMethods.md) (class)
+  - [ProcessCritical](Client/Helper/ProcessCritical.md) (class)
+  - [SetRegistry](Client/Helper/SetRegistry.md) (class)
+- `MessagePackLib.MessagePack`
+  - [BytesTools](MessagePackLib/MessagePack/BytesTools.md) (class)
+  - [MsgPack](MessagePackLib/MessagePack/MsgPack.md) (class)
+  - [MsgPackArray](MessagePackLib/MessagePack/MsgPackArray.md) (class)
+  - [MsgPackEnum](MessagePackLib/MessagePack/MsgPackEnum.md) (class)
+  - [MsgPackType](MessagePackLib/MessagePack/MsgPackType.md) (enum)
+  - [Zip](MessagePackLib/MessagePack/Zip.md) (class)
+- `Miscellaneous.Handler`
+  - [HandleBotKiller](Miscellaneous/Handler/HandleBotKiller.md) (class)
+  - [HandleDos](Miscellaneous/Handler/HandleDos.md) (class)
+  - [HandleShell](Miscellaneous/Handler/HandleShell.md) (class)
+  - [HandleTorrent](Miscellaneous/Handler/HandleTorrent.md) (class)
+  - [HandlerExecuteDotNetCode](Miscellaneous/Handler/HandlerExecuteDotNetCode.md) (class)
+  - [Settings](Miscellaneous/Handler/Settings.md) (class)
+- `Plugin`
+  - [ClipboardNotification](Plugin/ClipboardNotification.md) (class)
+  - [Connection](Plugin/Connection.md) (class)
+  - [FormChat](Plugin/FormChat.md) (class)
+  - [HandleLimeLogger](Plugin/HandleLimeLogger.md) (class)
+  - [HandleProcessManager](Plugin/HandleProcessManager.md) (class)
+  - [HandlerChat](Plugin/HandlerChat.md) (class)
+  - [Methods](Plugin/Methods.md) (class)
+  - [Packet](Plugin/Packet.md) (class)
+  - [Plugin](Plugin/Plugin.md) (class)
+  - [SendToMemory](Plugin/SendToMemory.md) (class)
+  - [TempSocket](Plugin/TempSocket.md) (class)
+- `Plugin.Browsers`
+  - [CredentialModel](Plugin/Browsers/CredentialModel.md) (class)
+  - [SQLiteHandler](Plugin/Browsers/SQLiteHandler.md) (class)
+- `Plugin.Browsers.Chromium`
+  - [Account](Plugin/Browsers/Chromium/Account.md) (class)
+  - [BCRYPT_AUTHENTICATED_CIPHER_MODE_INFO](Plugin/Browsers/Chromium/BCRYPT_AUTHENTICATED_CIPHER_MODE_INFO.md) (struct)
+  - [BCRYPT_KEY_LENGTHS_STRUCT](Plugin/Browsers/Chromium/BCRYPT_KEY_LENGTHS_STRUCT.md) (struct)
+  - [BCRYPT_OAEP_PADDING_INFO](Plugin/Browsers/Chromium/BCRYPT_OAEP_PADDING_INFO.md) (struct)
+  - [BCRYPT_PSS_PADDING_INFO](Plugin/Browsers/Chromium/BCRYPT_PSS_PADDING_INFO.md) (struct)
+  - [BCrypt](Plugin/Browsers/Chromium/BCrypt.md) (class)
+  - [Chromium](Plugin/Browsers/Chromium/Chromium.md) (class)
+  - [ChromiumCookie](Plugin/Browsers/Chromium/ChromiumCookie.md) (class)
+  - [ChromiumCookies](Plugin/Browsers/Chromium/ChromiumCookies.md) (class)
+- `Plugin.Browsers.Firefox`
+  - [Firefox](Plugin/Browsers/Firefox/Firefox.md) (class)
+  - [TSECItem](Plugin/Browsers/Firefox/TSECItem.md) (struct)
+- `Plugin.Browsers.Firefox.Cookies`
+  - [FFCookiesGrabber](Plugin/Browsers/Firefox/Cookies/FFCookiesGrabber.md) (class)
+  - [FirefoxCookie](Plugin/Browsers/Firefox/Cookies/FirefoxCookie.md) (class)
+- `Plugin.Handler`
+  - [FileManager](Plugin/Handler/FileManager.md) (class)
+  - [HandleBlankScreen](Plugin/Handler/HandleBlankScreen.md) (class)
+  - [HandlePcOptions](Plugin/Handler/HandlePcOptions.md) (class)
+  - [HandleSendTo](Plugin/Handler/HandleSendTo.md) (class)
+  - [HandleThumbnails](Plugin/Handler/HandleThumbnails.md) (class)
+  - [HandleUAC](Plugin/Handler/HandleUAC.md) (class)
+  - [HandleUninstall](Plugin/Handler/HandleUninstall.md) (class)
+  - [Wallpaper](Plugin/Handler/Wallpaper.md) (class)
+- `Plugin.StreamLibrary`
+  - [IUnsafeCodec](Plugin/StreamLibrary/IUnsafeCodec.md) (class)
+  - [IVideoCodec](Plugin/StreamLibrary/IVideoCodec.md) (class)
+- `Plugin.StreamLibrary.UnsafeCodecs`
+  - [UnsafeStreamCodec](Plugin/StreamLibrary/UnsafeCodecs/UnsafeStreamCodec.md) (class)
+- `Plugin.StreamLibrary.src`
+  - [JpgCompression](Plugin/StreamLibrary/src/JpgCompression.md) (class)
+  - [LzwCompression](Plugin/StreamLibrary/src/LzwCompression.md) (class)
+  - [NativeMethods](Plugin/StreamLibrary/src/NativeMethods.md) (class)
+- `Server`
+  - [Form1](Server/Form1.md) (class)
+  - [FormSendFileToMemory](Server/FormSendFileToMemory.md) (class)
+  - [Settings](Server/Settings.md) (class)
+  - [XmrSettings](Server/XmrSettings.md) (class)
+- `Server.Algorithm`
+  - [Aes256](Server/Algorithm/Aes256.md) (class)
+  - [GetHash](Server/Algorithm/GetHash.md) (class)
+  - [Sha256](Server/Algorithm/Sha256.md) (class)
+  - [Zip](Server/Algorithm/Zip.md) (class)
+- `Server.Connection`
+  - [Clients](Server/Connection/Clients.md) (class)
+- `Server.Forms`
+  - [FormAbout](Server/Forms/FormAbout.md) (class)
+  - [FormBlockClients](Server/Forms/FormBlockClients.md) (class)
+  - [FormBuilder](Server/Forms/FormBuilder.md) (class)
+  - [FormCertificate](Server/Forms/FormCertificate.md) (class)
+  - [FormChat](Server/Forms/FormChat.md) (class)
+  - [FormDOS](Server/Forms/FormDOS.md) (class)
+  - [FormDotNetEditor](Server/Forms/FormDotNetEditor.md) (class)
+  - [FormDownloadFile](Server/Forms/FormDownloadFile.md) (class)
+  - [FormFileManager](Server/Forms/FormFileManager.md) (class)
+  - [FormFileSearcher](Server/Forms/FormFileSearcher.md) (class)
+  - [FormKeylogger](Server/Forms/FormKeylogger.md) (class)
+  - [FormMiner](Server/Forms/FormMiner.md) (class)
+  - [FormPassword](Server/Forms/FormPassword.md) (class)
+  - [FormPorts](Server/Forms/FormPorts.md) (class)
+  - [FormProcessManager](Server/Forms/FormProcessManager.md) (class)
+  - [FormRemoteDesktop](Server/Forms/FormRemoteDesktop.md) (class)
+  - [FormShell](Server/Forms/FormShell.md) (class)
+  - [FormTorrent](Server/Forms/FormTorrent.md) (class)
+  - [FormWebcam](Server/Forms/FormWebcam.md) (class)
+- `Server.Handle_Packet`
+  - [HandleChat](Server/Handle_Packet/HandleChat.md) (class)
+  - [HandleFileManager](Server/Handle_Packet/HandleFileManager.md) (class)
+  - [HandleListView](Server/Handle_Packet/HandleListView.md) (class)
+  - [HandleLogs](Server/Handle_Packet/HandleLogs.md) (class)
+  - [HandleMiner](Server/Handle_Packet/HandleMiner.md) (class)
+  - [HandlePing](Server/Handle_Packet/HandlePing.md) (class)
+  - [HandleProcessManager](Server/Handle_Packet/HandleProcessManager.md) (class)
+  - [HandleRecovery](Server/Handle_Packet/HandleRecovery.md) (class)
+  - [HandleRemoteDesktop](Server/Handle_Packet/HandleRemoteDesktop.md) (class)
+  - [HandleReportWindow](Server/Handle_Packet/HandleReportWindow.md) (class)
+  - [HandleShell](Server/Handle_Packet/HandleShell.md) (class)
+  - [HandleThumbnails](Server/Handle_Packet/HandleThumbnails.md) (class)
+  - [HandlerFileSearcher](Server/Handle_Packet/HandlerFileSearcher.md) (class)
+  - [Packet](Server/Handle_Packet/Packet.md) (class)
+- `Server.Helper`
+  - [AsyncTask](Server/Helper/AsyncTask.md) (class)
+  - [CreateCertificate](Server/Helper/CreateCertificate.md) (class)
+  - [IconInjector](Server/Helper/IconInjector.md) (class)
+  - [ListViewColumnSorter](Server/Helper/ListViewColumnSorter.md) (class)
+  - [ListviewDoubleBuffer](Server/Helper/ListviewDoubleBuffer.md) (class)
+  - [Methods](Server/Helper/Methods.md) (class)
+  - [ReferenceLoader](Server/Helper/ReferenceLoader.md) (class)
+- `Server.MessagePack`
+  - [BytesTools](Server/MessagePack/BytesTools.md) (class)
+  - [MsgPack](Server/MessagePack/MsgPack.md) (class)
+  - [MsgPackArray](Server/MessagePack/MsgPackArray.md) (class)
+  - [MsgPackEnum](Server/MessagePack/MsgPackEnum.md) (class)
+  - [MsgPackType](Server/MessagePack/MsgPackType.md) (enum)
+- `Server.RenamingObfuscation`
+  - [EncryptString](Server/RenamingObfuscation/EncryptString.md) (class)
+  - [Renaming](Server/RenamingObfuscation/Renaming.md) (class)
+- `Server.RenamingObfuscation.Classes`
+  - [Base64](Server/RenamingObfuscation/Classes/Base64.md) (class)
+  - [ClassesRenaming](Server/RenamingObfuscation/Classes/ClassesRenaming.md) (class)
+  - [FieldsRenaming](Server/RenamingObfuscation/Classes/FieldsRenaming.md) (class)
+  - [ImportResolver](Server/RenamingObfuscation/Classes/ImportResolver.md) (class)
+  - [InjectHelper](Server/RenamingObfuscation/Classes/InjectHelper.md) (class)
+  - [MethodsRenaming](Server/RenamingObfuscation/Classes/MethodsRenaming.md) (class)
+  - [NamespacesRenaming](Server/RenamingObfuscation/Classes/NamespacesRenaming.md) (class)
+  - [PropertiesRenaming](Server/RenamingObfuscation/Classes/PropertiesRenaming.md) (class)
+  - [Utils](Server/RenamingObfuscation/Classes/Utils.md) (class)
+- `Server.RenamingObfuscation.Interfaces`
+  - [ICrypto](Server/RenamingObfuscation/Interfaces/ICrypto.md) (interface)
+  - [IRenaming](Server/RenamingObfuscation/Interfaces/IRenaming.md) (interface)
+- `Server.StreamLibrary`
+  - [JpgCompression](Server/StreamLibrary/JpgCompression.md) (class)
+  - [NativeMethods](Server/StreamLibrary/NativeMethods.md) (class)
+  - [UnsafeStreamCodec](Server/StreamLibrary/UnsafeStreamCodec.md) (class)
+- `StreamLibrary`
+  - [CodecOption](StreamLibrary/CodecOption.md) (enum)
+  - [IUnsafeCodec](StreamLibrary/IUnsafeCodec.md) (class)
+  - [IVideoCodec](StreamLibrary/IVideoCodec.md) (class)
+- `StreamLibrary.UnsafeCodecs`
+  - [UnsafeStreamCodec](StreamLibrary/UnsafeCodecs/UnsafeStreamCodec.md) (class)
+- `StreamLibrary.src`
+  - [JpgCompression](StreamLibrary/src/JpgCompression.md) (class)
+  - [LzwCompression](StreamLibrary/src/LzwCompression.md) (class)
+  - [NativeMethods](StreamLibrary/src/NativeMethods.md) (class)
+
+## 如何重新生成本文档
+
+```bash
+python3 scripts/gen_cs_api_docs.py
+```
+
+生成后打开 `docs/api/README.md` 浏览命名空间与类型索引，进入各类型页面查看方法/属性/字段与示例。

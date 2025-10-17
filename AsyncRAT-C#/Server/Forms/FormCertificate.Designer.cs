@@ -1,4 +1,4 @@
-﻿namespace Server.Forms
+namespace Server.Forms
 {
     partial class FormCertificate
     {
@@ -46,7 +46,7 @@
             this.groupBox1.Size = new System.Drawing.Size(579, 189);
             this.groupBox1.TabIndex = 0;
             this.groupBox1.TabStop = false;
-            this.groupBox1.Text = "New Certificate";
+            this.groupBox1.Text = "新建证书";
             // 
             // button1
             // 
@@ -54,7 +54,7 @@
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(149, 39);
             this.button1.TabIndex = 0;
-            this.button1.Text = "OK";
+            this.button1.Text = "确定";
             this.button1.UseVisualStyleBackColor = true;
             this.button1.Click += new System.EventHandler(this.Button1_Click);
             // 
@@ -64,7 +64,7 @@
             this.textBox1.Name = "textBox1";
             this.textBox1.Size = new System.Drawing.Size(325, 26);
             this.textBox1.TabIndex = 1;
-            this.textBox1.Text = "AsyncRAT Server";
+            this.textBox1.Text = "AsyncRAT 服务器";
             // 
             // label1
             // 
@@ -73,7 +73,7 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(132, 20);
             this.label1.TabIndex = 0;
-            this.label1.Text = "-Certificate Name";
+            this.label1.Text = "-证书名称";
             // 
             // FormCertificate
             // 
@@ -85,7 +85,7 @@
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FormCertificate";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Certificate";
+            this.Text = "证书";
             this.Load += new System.EventHandler(this.FormCertificate_Load);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();

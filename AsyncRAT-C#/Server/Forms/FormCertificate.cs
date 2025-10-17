@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Security.Cryptography.X509Certificates;
@@ -39,7 +39,7 @@ namespace Server.Forms
             {
                 if (string.IsNullOrWhiteSpace(textBox1.Text)) return;
 
-                button1.Text = "Please wait";
+                button1.Text = "请稍候";
                 button1.Enabled = false;
                 textBox1.Enabled = false;
                 await Task.Run(() =>
@@ -68,7 +68,7 @@ namespace Server.Forms
                         Program.form1.listView1.BeginInvoke((MethodInvoker)(() =>
                         {
                             MessageBox.Show(this, ex.Message, "Certificate", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
-                            button1.Text = "OK";
+                            button1.Text = "确定";
                             button1.Enabled = true;
                             textBox1.Enabled = true;
                         }));
@@ -78,7 +78,7 @@ namespace Server.Forms
             catch (Exception ex)
             {
                 MessageBox.Show(this, ex.Message, "Certificate", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
-                button1.Text = "Ok";
+                button1.Text = "确定";
                 button1.Enabled = true;
             }
         }

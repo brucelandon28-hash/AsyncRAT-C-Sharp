@@ -1,4 +1,4 @@
-﻿using Server.MessagePack;
+using Server.MessagePack;
 using Server.Connection;
 using System;
 using System.Windows.Forms;
@@ -32,7 +32,7 @@ namespace Server.Forms
                     msgpack.ForcePathObject("Path").AsString = listView1.SelectedItems[0].ToolTipText;
                     listView1.Enabled = false;
                     toolStripStatusLabel3.ForeColor = Color.Green;
-                    toolStripStatusLabel3.Text = "Please Wait";
+                    toolStripStatusLabel3.Text = "请稍候";
                     ThreadPool.QueueUserWorkItem(Client.Send, msgpack.Encode2Bytes());
                 }
             }
@@ -138,7 +138,7 @@ namespace Server.Forms
                                 SD.FileSize = new FileInfo(ofile).Length;
                                 SD.labelfile.Text = Path.GetFileName(ofile);
                                 SD.FullFileName = ofile;
-                                SD.label1.Text = "Upload:";
+                                SD.label1.Text = "上传:";
                                 SD.ClientFullFileName = toolStripStatusLabel1.Text + "\\" + Path.GetFileName(ofile);
                                 MsgPack msgpack = new MsgPack();
                                 msgpack.ForcePathObject("Packet").AsString = "fileManager";

@@ -1,4 +1,4 @@
-﻿namespace Server.Forms
+namespace Server.Forms
 {
     partial class FormPassword
     {
@@ -55,27 +55,27 @@
             // 
             // columnHeader1
             // 
-            this.columnHeader1.Text = "CLIENT ID";
+            this.columnHeader1.Text = "客户端ID";
             this.columnHeader1.Width = 127;
             // 
             // columnHeader2
             // 
-            this.columnHeader2.Text = "URL";
+            this.columnHeader2.Text = "网址";
             this.columnHeader2.Width = 88;
             // 
             // columnHeader3
             // 
-            this.columnHeader3.Text = "USER";
+            this.columnHeader3.Text = "用户";
             this.columnHeader3.Width = 90;
             // 
             // columnHeader4
             // 
-            this.columnHeader4.Text = "PASS";
+            this.columnHeader4.Text = "密码";
             this.columnHeader4.Width = 101;
             // 
             // columnHeader5
             // 
-            this.columnHeader5.Text = "APPLICATION";
+            this.columnHeader5.Text = "应用";
             this.columnHeader5.Width = 155;
             // 
             // FormPassword
@@ -86,7 +86,7 @@
             this.Controls.Add(this.listView1);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FormPassword";
-            this.Text = "FormPassword";
+            this.Text = "密码恢复";
             this.ResumeLayout(false);
 
         }

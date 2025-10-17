@@ -1,4 +1,4 @@
-﻿namespace Server.Forms
+namespace Server.Forms
 {
     partial class FormDownloadFile
     {
@@ -44,7 +44,7 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(75, 20);
             this.label1.TabIndex = 0;
-            this.label1.Text = "Downlad:";
+            this.label1.Text = "下载:";
             // 
             // timer1
             // 
@@ -67,7 +67,7 @@
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(38, 20);
             this.label3.TabIndex = 0;
-            this.label3.Text = "File:";
+            this.label3.Text = "文件:";
             // 
             // labelfile
             // 
@@ -91,7 +91,7 @@
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "FormDownloadFile";
-            this.Text = "SocketDownload";
+            this.Text = "Socket下载";
             this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.SocketDownload_FormClosed);
             this.ResumeLayout(false);
             this.PerformLayout();

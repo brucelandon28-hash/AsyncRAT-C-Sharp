@@ -1,4 +1,4 @@
-﻿namespace Server.Forms
+namespace Server.Forms
 {
     partial class FormProcessManager
     {
@@ -67,12 +67,12 @@
             // 
             // lv_name
             // 
-            this.lv_name.Text = "Name";
+            this.lv_name.Text = "名称";
             this.lv_name.Width = 281;
             // 
             // lv_id
             // 
-            this.lv_id.Text = "ID";
+            this.lv_id.Text = "进程ID";
             this.lv_id.Width = 150;
             // 
             // contextMenuStrip1
@@ -88,14 +88,14 @@
             // 
             this.killToolStripMenuItem.Name = "killToolStripMenuItem";
             this.killToolStripMenuItem.Size = new System.Drawing.Size(143, 32);
-            this.killToolStripMenuItem.Text = "Kill";
+            this.killToolStripMenuItem.Text = "结束";
             this.killToolStripMenuItem.Click += new System.EventHandler(this.killToolStripMenuItem_Click);
             // 
             // refreshToolStripMenuItem
             // 
             this.refreshToolStripMenuItem.Name = "refreshToolStripMenuItem";
             this.refreshToolStripMenuItem.Size = new System.Drawing.Size(143, 32);
-            this.refreshToolStripMenuItem.Text = "Refresh";
+            this.refreshToolStripMenuItem.Text = "刷新";
             this.refreshToolStripMenuItem.Click += new System.EventHandler(this.refreshToolStripMenuItem_Click);
             // 
             // imageList1
@@ -117,7 +117,7 @@
             this.Controls.Add(this.listView1);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FormProcessManager";
-            this.Text = "ProcessManager";
+            this.Text = "进程管理器";
             this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.FormProcessManager_FormClosed);
             this.contextMenuStrip1.ResumeLayout(false);
             this.ResumeLayout(false);

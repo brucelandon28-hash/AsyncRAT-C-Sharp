@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Windows.Forms;
 using Server.Helper;
 using System.Text;
@@ -221,7 +221,7 @@ namespace Server.Forms
                         {
                             IconInjector.InjectIcon(saveFileDialog1.FileName, txtIcon.Text);
                         }
-                        MessageBox.Show("Done!", "AsyncRAT | Builder", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        MessageBox.Show("完成！", "AsyncRAT | 生成器", MessageBoxButtons.OK, MessageBoxIcon.Information);
                         SaveSettings();
                         this.Close();
                     }
@@ -229,7 +229,7 @@ namespace Server.Forms
             }
             catch (Exception ex)
             {
-                MessageBox.Show(ex.Message, "AsyncRAT | Builder", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(ex.Message, "AsyncRAT | 生成器", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 asmDef?.Dispose();
                 btnBuild.Enabled = true;
 

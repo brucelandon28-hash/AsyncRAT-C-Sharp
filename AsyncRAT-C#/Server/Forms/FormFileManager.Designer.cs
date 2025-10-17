@@ -1,4 +1,4 @@
-﻿namespace Server.Forms
+namespace Server.Forms
 {
     partial class FormFileManager
     {
@@ -29,8 +29,8 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            System.Windows.Forms.ListViewGroup listViewGroup1 = new System.Windows.Forms.ListViewGroup("Folders", System.Windows.Forms.HorizontalAlignment.Left);
-            System.Windows.Forms.ListViewGroup listViewGroup2 = new System.Windows.Forms.ListViewGroup("File", System.Windows.Forms.HorizontalAlignment.Left);
+            System.Windows.Forms.ListViewGroup listViewGroup1 = new System.Windows.Forms.ListViewGroup("文件夹", System.Windows.Forms.HorizontalAlignment.Left);
+            System.Windows.Forms.ListViewGroup listViewGroup2 = new System.Windows.Forms.ListViewGroup("文件", System.Windows.Forms.HorizontalAlignment.Left);
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormFileManager));
             this.listView1 = new System.Windows.Forms.ListView();
             this.contextMenuStrip1 = new System.Windows.Forms.ContextMenuStrip(this.components);
@@ -132,14 +132,14 @@
             // 
             this.backToolStripMenuItem.Name = "backToolStripMenuItem";
             this.backToolStripMenuItem.Size = new System.Drawing.Size(232, 32);
-            this.backToolStripMenuItem.Text = "Back";
+            this.backToolStripMenuItem.Text = "返回";
             this.backToolStripMenuItem.Click += new System.EventHandler(this.backToolStripMenuItem_Click);
             // 
             // rEFRESHToolStripMenuItem
             // 
             this.rEFRESHToolStripMenuItem.Name = "rEFRESHToolStripMenuItem";
             this.rEFRESHToolStripMenuItem.Size = new System.Drawing.Size(232, 32);
-            this.rEFRESHToolStripMenuItem.Text = "Refresh";
+            this.rEFRESHToolStripMenuItem.Text = "刷新";
             this.rEFRESHToolStripMenuItem.Click += new System.EventHandler(this.rEFRESHToolStripMenuItem_Click);
             // 
             // gOTOToolStripMenuItem
@@ -152,27 +152,27 @@
             this.driversListsToolStripMenuItem});
             this.gOTOToolStripMenuItem.Name = "gOTOToolStripMenuItem";
             this.gOTOToolStripMenuItem.Size = new System.Drawing.Size(232, 32);
-            this.gOTOToolStripMenuItem.Text = "Go To";
+            this.gOTOToolStripMenuItem.Text = "跳转到";
             // 
             // dESKTOPToolStripMenuItem
             // 
             this.dESKTOPToolStripMenuItem.Name = "dESKTOPToolStripMenuItem";
             this.dESKTOPToolStripMenuItem.Size = new System.Drawing.Size(204, 34);
-            this.dESKTOPToolStripMenuItem.Text = "Desktop";
+            this.dESKTOPToolStripMenuItem.Text = "桌面";
             this.dESKTOPToolStripMenuItem.Click += new System.EventHandler(this.DESKTOPToolStripMenuItem_Click);
             // 
             // aPPDATAToolStripMenuItem
             // 
             this.aPPDATAToolStripMenuItem.Name = "aPPDATAToolStripMenuItem";
             this.aPPDATAToolStripMenuItem.Size = new System.Drawing.Size(204, 34);
-            this.aPPDATAToolStripMenuItem.Text = "AppData";
+            this.aPPDATAToolStripMenuItem.Text = "应用数据";
             this.aPPDATAToolStripMenuItem.Click += new System.EventHandler(this.APPDATAToolStripMenuItem_Click);
             // 
             // userProfileToolStripMenuItem
             // 
             this.userProfileToolStripMenuItem.Name = "userProfileToolStripMenuItem";
             this.userProfileToolStripMenuItem.Size = new System.Drawing.Size(204, 34);
-            this.userProfileToolStripMenuItem.Text = "User Profile";
+            this.userProfileToolStripMenuItem.Text = "用户配置";
             this.userProfileToolStripMenuItem.Click += new System.EventHandler(this.UserProfileToolStripMenuItem_Click);
             // 
             // toolStripSeparator2
@@ -184,7 +184,7 @@
             // 
             this.driversListsToolStripMenuItem.Name = "driversListsToolStripMenuItem";
             this.driversListsToolStripMenuItem.Size = new System.Drawing.Size(204, 34);
-            this.driversListsToolStripMenuItem.Text = "Drivers";
+            this.driversListsToolStripMenuItem.Text = "驱动器";
             this.driversListsToolStripMenuItem.Click += new System.EventHandler(this.DriversListsToolStripMenuItem_Click);
             // 
             // toolStripSeparator1
@@ -196,56 +196,56 @@
             // 
             this.downloadToolStripMenuItem.Name = "downloadToolStripMenuItem";
             this.downloadToolStripMenuItem.Size = new System.Drawing.Size(232, 32);
-            this.downloadToolStripMenuItem.Text = "Download";
+            this.downloadToolStripMenuItem.Text = "下载";
             this.downloadToolStripMenuItem.Click += new System.EventHandler(this.downloadToolStripMenuItem_Click);
             // 
             // uPLOADToolStripMenuItem
             // 
             this.uPLOADToolStripMenuItem.Name = "uPLOADToolStripMenuItem";
             this.uPLOADToolStripMenuItem.Size = new System.Drawing.Size(232, 32);
-            this.uPLOADToolStripMenuItem.Text = "Upload";
+            this.uPLOADToolStripMenuItem.Text = "上传";
             this.uPLOADToolStripMenuItem.Click += new System.EventHandler(this.uPLOADToolStripMenuItem_Click);
             // 
             // eXECUTEToolStripMenuItem
             // 
             this.eXECUTEToolStripMenuItem.Name = "eXECUTEToolStripMenuItem";
             this.eXECUTEToolStripMenuItem.Size = new System.Drawing.Size(232, 32);
-            this.eXECUTEToolStripMenuItem.Text = "Execute";
+            this.eXECUTEToolStripMenuItem.Text = "执行";
             this.eXECUTEToolStripMenuItem.Click += new System.EventHandler(this.eXECUTEToolStripMenuItem_Click);
             // 
             // renameToolStripMenuItem
             // 
             this.renameToolStripMenuItem.Name = "renameToolStripMenuItem";
             this.renameToolStripMenuItem.Size = new System.Drawing.Size(232, 32);
-            this.renameToolStripMenuItem.Text = "Rename";
+            this.renameToolStripMenuItem.Text = "重命名";
             this.renameToolStripMenuItem.Click += new System.EventHandler(this.RenameToolStripMenuItem_Click);
             // 
             // copyToolStripMenuItem
             // 
             this.copyToolStripMenuItem.Name = "copyToolStripMenuItem";
             this.copyToolStripMenuItem.Size = new System.Drawing.Size(232, 32);
-            this.copyToolStripMenuItem.Text = "Copy";
+            this.copyToolStripMenuItem.Text = "复制";
             this.copyToolStripMenuItem.Click += new System.EventHandler(this.CopyToolStripMenuItem_Click);
             // 
             // cutToolStripMenuItem1
             // 
             this.cutToolStripMenuItem1.Name = "cutToolStripMenuItem1";
             this.cutToolStripMenuItem1.Size = new System.Drawing.Size(232, 32);
-            this.cutToolStripMenuItem1.Text = "Cut";
+            this.cutToolStripMenuItem1.Text = "剪切";
             this.cutToolStripMenuItem1.Click += new System.EventHandler(this.CutToolStripMenuItem1_Click);
             // 
             // pasteToolStripMenuItem
             // 
             this.pasteToolStripMenuItem.Name = "pasteToolStripMenuItem";
             this.pasteToolStripMenuItem.Size = new System.Drawing.Size(232, 32);
-            this.pasteToolStripMenuItem.Text = "Paste";
+            this.pasteToolStripMenuItem.Text = "粘贴";
             this.pasteToolStripMenuItem.Click += new System.EventHandler(this.PasteToolStripMenuItem_Click_1);
             // 
             // dELETEToolStripMenuItem
             // 
             this.dELETEToolStripMenuItem.Name = "dELETEToolStripMenuItem";
             this.dELETEToolStripMenuItem.Size = new System.Drawing.Size(232, 32);
-            this.dELETEToolStripMenuItem.Text = "Delete";
+            this.dELETEToolStripMenuItem.Text = "删除";
             this.dELETEToolStripMenuItem.Click += new System.EventHandler(this.dELETEToolStripMenuItem_Click);
             // 
             // toolStripSeparator4
@@ -268,7 +268,7 @@
             // 
             this.installToolStripMenuItem.Name = "installToolStripMenuItem";
             this.installToolStripMenuItem.Size = new System.Drawing.Size(263, 34);
-            this.installToolStripMenuItem.Text = "Hidden Installation";
+            this.installToolStripMenuItem.Text = "隐藏安装";
             this.installToolStripMenuItem.Click += new System.EventHandler(this.InstallToolStripMenuItem_Click);
             // 
             // toolStripSeparator6
@@ -280,14 +280,14 @@
             // 
             this.zipToolStripMenuItem.Name = "zipToolStripMenuItem";
             this.zipToolStripMenuItem.Size = new System.Drawing.Size(263, 34);
-            this.zipToolStripMenuItem.Text = "Zip";
+            this.zipToolStripMenuItem.Text = "压缩";
             this.zipToolStripMenuItem.Click += new System.EventHandler(this.ZipToolStripMenuItem_Click);
             // 
             // unzipToolStripMenuItem
             // 
             this.unzipToolStripMenuItem.Name = "unzipToolStripMenuItem";
             this.unzipToolStripMenuItem.Size = new System.Drawing.Size(263, 34);
-            this.unzipToolStripMenuItem.Text = "Unzip";
+            this.unzipToolStripMenuItem.Text = "解压缩";
             this.unzipToolStripMenuItem.Click += new System.EventHandler(this.UnzipToolStripMenuItem_Click);
             // 
             // toolStripSeparator5
@@ -299,7 +299,7 @@
             // 
             this.createFolderToolStripMenuItem.Name = "createFolderToolStripMenuItem";
             this.createFolderToolStripMenuItem.Size = new System.Drawing.Size(232, 32);
-            this.createFolderToolStripMenuItem.Text = "Create Folder";
+            this.createFolderToolStripMenuItem.Text = "创建文件夹";
             this.createFolderToolStripMenuItem.Click += new System.EventHandler(this.CreateFolderToolStripMenuItem_Click);
             // 
             // toolStripSeparator3
@@ -311,7 +311,7 @@
             // 
             this.openClientFolderToolStripMenuItem.Name = "openClientFolderToolStripMenuItem";
             this.openClientFolderToolStripMenuItem.Size = new System.Drawing.Size(232, 32);
-            this.openClientFolderToolStripMenuItem.Text = "Open Client Folder";
+            this.openClientFolderToolStripMenuItem.Text = "打开客户端文件夹";
             this.openClientFolderToolStripMenuItem.Click += new System.EventHandler(this.OpenClientFolderToolStripMenuItem_Click);
             // 
             // imageList1
@@ -369,7 +369,7 @@
             this.Controls.Add(this.listView1);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FormFileManager";
-            this.Text = "FileManager";
+            this.Text = "文件管理器";
             this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.FormFileManager_FormClosed);
             this.contextMenuStrip1.ResumeLayout(false);
             this.statusStrip1.ResumeLayout(false);
